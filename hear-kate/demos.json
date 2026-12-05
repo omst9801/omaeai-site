@@ -1,0 +1,2211 @@
+{
+ "_note": "Hear Kate in Action. Each demo is a SCRIPT until an approved recording exists: set audio to the file under hear-kate/audio/, duration in seconds, status \"verified\", and give each turn its start time \"t\" (seconds) from the recording's own transcript timestamps — the captions then follow the audio. Only verified demos show a player. Businesses, callers and the calendar are fictional; the team-side steps (confirmed, dispatched) are simulated. Kate records appointment REQUESTS; she never books or confirms on the call.",
+ "industries": [
+  "hvac",
+  "bakery",
+  "legal",
+  "dental",
+  "realestate"
+ ],
+ "languages": [
+  "en",
+  "es-419",
+  "fr-ca"
+ ],
+ "demos": {
+  "bakery-en": {
+   "industry": "bakery",
+   "lang": "en",
+   "business": "Maple Street Bakery (fictional)",
+   "title": "A custom birthday cake",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Thank you for calling Maple Street Bakery, this is Kate. I'm the AI receptionist here. How can I help?"
+    ],
+    [
+     "caller",
+     "Hi! I'd like to order a birthday cake for Saturday."
+    ],
+    [
+     "kate",
+     "Lovely. Custom cakes need forty-eight hours' notice, so Saturday works. Is it for pickup or delivery?"
+    ],
+    [
+     "caller",
+     "Pickup, please. Chocolate, for about twenty people."
+    ],
+    [
+     "kate",
+     "Got it — a chocolate cake for about twenty, picked up Saturday. Can I have your name and the best number to reach you?"
+    ],
+    [
+     "caller",
+     "It's Dana, and my number ends in 4417."
+    ],
+    [
+     "kate",
+     "Thanks, Dana. I've recorded your order request for the team; they'll confirm the details and the price with you. Anything else?"
+    ],
+    [
+     "caller",
+     "That's all, thanks!"
+    ],
+    [
+     "kate",
+     "You're welcome. Have a wonderful day!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Dana",
+    "last4": "4417",
+    "reason": "Custom cake order",
+    "summary": "Dana asked for a chocolate birthday cake for about 20 people, pickup on Saturday. Kate confirmed the 48-hour notice and recorded the order request.",
+    "request": "Order request: chocolate cake, ~20 people, pickup Saturday",
+    "appointment": null,
+    "follow_up": "pending"
+   },
+   "scenario": "bakery"
+  },
+  "hvac-en": {
+   "industry": "hvac",
+   "lang": "en",
+   "business": "Northline Heating & Cooling (fictional)",
+   "title": "No heat on a cold morning",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Thanks for calling Northline Heating & Cooling, this is Kate. I'm the AI receptionist here. How can I help?"
+    ],
+    [
+     "caller",
+     "Our furnace stopped working last night and the house is getting cold."
+    ],
+    [
+     "kate",
+     "I'm sorry, that's no fun on a cold day. First, do you smell gas at all?"
+    ],
+    [
+     "caller",
+     "No, nothing like that."
+    ],
+    [
+     "kate",
+     "Good. I can take a service visit request for a technician. What's the address, and when would you prefer someone to come?"
+    ],
+    [
+     "caller",
+     "412 Birch Road. Today if possible, otherwise tomorrow morning."
+    ],
+    [
+     "kate",
+     "Thank you. I've recorded a service request for 412 Birch Road — today, or tomorrow morning. The team will call you to confirm a time. What's your name and number?"
+    ],
+    [
+     "caller",
+     "Mike, the number ends in 2290."
+    ],
+    [
+     "kate",
+     "Thanks, Mike. If you ever smell gas, leave the house and call your gas utility or 911. Stay warm!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Mike",
+    "last4": "2290",
+    "reason": "Furnace not working",
+    "summary": "Mike reported the furnace stopped overnight; no gas smell. Kate recorded a service visit request for 412 Birch Road, today or tomorrow morning.",
+    "request": "Service visit request",
+    "appointment": {
+     "service": "Furnace repair visit",
+     "preferred": "Today, or tomorrow morning"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "hvac"
+  },
+  "dental-en": {
+   "industry": "dental",
+   "lang": "en",
+   "business": "Bright Harbor Dental (fictional)",
+   "title": "A new patient cleaning",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Thank you for calling Bright Harbor Dental, this is Kate. I'm the AI receptionist here. How can I help?"
+    ],
+    [
+     "caller",
+     "Hi, I'm new to the area and I'd like to book a cleaning."
+    ],
+    [
+     "kate",
+     "Welcome! I can take an appointment request for a new-patient cleaning. Which days or times usually work best for you?"
+    ],
+    [
+     "caller",
+     "Weekday mornings. Also, do you take Delta Dental?"
+    ],
+    [
+     "kate",
+     "I don't want to give you the wrong information about insurance, so I'll note your question for the team and they'll confirm it when they call."
+    ],
+    [
+     "caller",
+     "Perfect. I'm Priya, my number ends in 8053."
+    ],
+    [
+     "kate",
+     "Thanks, Priya. I've recorded your request for a cleaning on a weekday morning, with your insurance question. The team will contact you to confirm."
+    ],
+    [
+     "caller",
+     "Great, thank you."
+    ],
+    [
+     "kate",
+     "You're welcome — welcome to the neighborhood!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Priya",
+    "last4": "8053",
+    "reason": "New patient cleaning",
+    "summary": "Priya, a new patient, asked for a cleaning on a weekday morning and whether the office accepts Delta Dental. Kate recorded the request and the insurance question.",
+    "request": "Question for the team: accepts Delta Dental?",
+    "appointment": {
+     "service": "New-patient cleaning",
+     "preferred": "Weekday mornings"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "dental"
+  },
+  "realestate-en": {
+   "industry": "realestate",
+   "lang": "en",
+   "business": "Cedar & Main Realty (fictional)",
+   "title": "A showing request",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Thanks for calling Cedar & Main Realty, this is Kate. I'm the AI receptionist here. How can I help?"
+    ],
+    [
+     "caller",
+     "I saw your listing on Oak Lane and I'd love to see it this weekend."
+    ],
+    [
+     "kate",
+     "Happy to help. I'll take a showing request for the agent. Is that the house at 24 Oak Lane?"
+    ],
+    [
+     "caller",
+     "Yes, that's the one. Saturday afternoon would be ideal."
+    ],
+    [
+     "kate",
+     "Got it — 24 Oak Lane, Saturday afternoon. Are you already working with an agent, or is this your first contact with us?"
+    ],
+    [
+     "caller",
+     "First contact. I'm Jordan; my number ends in 6631."
+    ],
+    [
+     "kate",
+     "Thanks, Jordan. I've recorded your showing request; the listing agent will call you to confirm a time."
+    ],
+    [
+     "caller",
+     "Sounds good."
+    ],
+    [
+     "kate",
+     "Wonderful. Have a great day!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Jordan",
+    "last4": "6631",
+    "reason": "Showing request",
+    "summary": "Jordan asked to see 24 Oak Lane on Saturday afternoon; first contact, no agent yet. Kate recorded a showing request for the listing agent.",
+    "request": "New buyer lead",
+    "appointment": {
+     "service": "Showing — 24 Oak Lane",
+     "preferred": "Saturday afternoon"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "realestate"
+  },
+  "bakery-es-419": {
+   "industry": "bakery",
+   "lang": "es-419",
+   "business": "Maple Street Bakery (fictional)",
+   "title": "Un pastel de cumpleaños",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Gracias por llamar a Maple Street Bakery, habla Kate. Soy la recepcionista virtual con IA. ¿En qué le puedo ayudar?"
+    ],
+    [
+     "caller",
+     "Hola, quisiera encargar un pastel de cumpleaños para el sábado."
+    ],
+    [
+     "kate",
+     "¡Con mucho gusto! Los pasteles personalizados necesitan cuarenta y ocho horas de anticipación, así que el sábado está bien. ¿Lo recoge o se lo enviamos?"
+    ],
+    [
+     "caller",
+     "Lo recojo. De chocolate, para unas veinte personas."
+    ],
+    [
+     "kate",
+     "Perfecto: pastel de chocolate para unas veinte personas, para recoger el sábado. ¿Me da su nombre y un número de contacto?"
+    ],
+    [
+     "caller",
+     "Soy Lucía, mi número termina en 4417."
+    ],
+    [
+     "kate",
+     "Gracias, Lucía. Ya registré su pedido para el equipo; ellos le confirmarán los detalles y el precio. ¿Algo más?"
+    ],
+    [
+     "caller",
+     "Eso es todo, gracias."
+    ],
+    [
+     "kate",
+     "¡Con gusto! Que tenga un excelente día."
+    ]
+   ],
+   "inbox": {
+    "caller": "Lucía",
+    "last4": "4417",
+    "reason": "Pedido de pastel personalizado",
+    "summary": "Lucía pidió un pastel de chocolate para unas 20 personas, para recoger el sábado. Kate confirmó las 48 horas de anticipación y registró el pedido.",
+    "request": "Pedido: pastel de chocolate, ~20 personas, recoger el sábado",
+    "appointment": null,
+    "follow_up": "pending"
+   },
+   "scenario": "bakery"
+  },
+  "hvac-es-419": {
+   "industry": "hvac",
+   "lang": "es-419",
+   "business": "Northline Heating & Cooling (fictional)",
+   "title": "Sin calefacción",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Gracias por llamar a Northline Heating & Cooling, habla Kate. Soy la recepcionista virtual con IA. ¿En qué le puedo ayudar?"
+    ],
+    [
+     "caller",
+     "La calefacción dejó de funcionar anoche y la casa está fría."
+    ],
+    [
+     "kate",
+     "Lo siento mucho. Primero, ¿siente olor a gas?"
+    ],
+    [
+     "caller",
+     "No, para nada."
+    ],
+    [
+     "kate",
+     "Bien. Puedo registrar una solicitud de visita técnica. ¿Cuál es la dirección y cuándo le gustaría la visita?"
+    ],
+    [
+     "caller",
+     "412 Birch Road. Hoy si se puede; si no, mañana temprano."
+    ],
+    [
+     "kate",
+     "Gracias. Registré la solicitud para 412 Birch Road: hoy o mañana temprano. El equipo le llamará para confirmar la hora. ¿Su nombre y número?"
+    ],
+    [
+     "caller",
+     "Carlos, termina en 2290."
+    ],
+    [
+     "kate",
+     "Gracias, Carlos. Si alguna vez siente olor a gas, salga de la casa y llame a la compañía de gas o al 911. ¡Que esté bien!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Carlos",
+    "last4": "2290",
+    "reason": "Calefacción sin funcionar",
+    "summary": "Carlos informó que la calefacción dejó de funcionar; sin olor a gas. Kate registró una solicitud de visita para 412 Birch Road, hoy o mañana temprano.",
+    "request": "Solicitud de visita técnica",
+    "appointment": {
+     "service": "Reparación de calefacción",
+     "preferred": "Hoy o mañana temprano"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "hvac"
+  },
+  "dental-es-419": {
+   "industry": "dental",
+   "lang": "es-419",
+   "business": "Bright Harbor Dental (fictional)",
+   "title": "Una limpieza para paciente nuevo",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Gracias por llamar a Bright Harbor Dental, habla Kate. Soy la recepcionista virtual con IA. ¿En qué le puedo ayudar?"
+    ],
+    [
+     "caller",
+     "Hola, soy nueva en la zona y quisiera una limpieza dental."
+    ],
+    [
+     "kate",
+     "¡Bienvenida! Puedo registrar una solicitud de cita para limpieza de paciente nuevo. ¿Qué días u horarios le acomodan?"
+    ],
+    [
+     "caller",
+     "Entre semana por la mañana. ¿Aceptan Delta Dental?"
+    ],
+    [
+     "kate",
+     "No quiero darle información equivocada sobre seguros, así que anoto su pregunta para que el equipo se la confirme cuando le llame."
+    ],
+    [
+     "caller",
+     "Perfecto. Me llamo Ana, mi número termina en 8053."
+    ],
+    [
+     "kate",
+     "Gracias, Ana. Registré su solicitud de limpieza entre semana por la mañana, con su pregunta sobre el seguro. El equipo le contactará para confirmar."
+    ],
+    [
+     "caller",
+     "Muchas gracias."
+    ],
+    [
+     "kate",
+     "Con gusto. ¡Bienvenida al vecindario!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Ana",
+    "last4": "8053",
+    "reason": "Limpieza, paciente nueva",
+    "summary": "Ana, paciente nueva, pidió una limpieza entre semana por la mañana y preguntó por Delta Dental. Kate registró la solicitud y la pregunta.",
+    "request": "Pregunta para el equipo: ¿aceptan Delta Dental?",
+    "appointment": {
+     "service": "Limpieza de paciente nuevo",
+     "preferred": "Entre semana por la mañana"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "dental"
+  },
+  "realestate-es-419": {
+   "industry": "realestate",
+   "lang": "es-419",
+   "business": "Cedar & Main Realty (fictional)",
+   "title": "Solicitud para ver una casa",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Gracias por llamar a Cedar & Main Realty, habla Kate. Soy la recepcionista virtual con IA. ¿En qué le puedo ayudar?"
+    ],
+    [
+     "caller",
+     "Vi su casa en Oak Lane y me gustaría verla este fin de semana."
+    ],
+    [
+     "kate",
+     "Con gusto. Registro una solicitud de visita para el agente. ¿Es la casa de 24 Oak Lane?"
+    ],
+    [
+     "caller",
+     "Sí, esa. El sábado por la tarde sería ideal."
+    ],
+    [
+     "kate",
+     "Perfecto: 24 Oak Lane, sábado por la tarde. ¿Ya trabaja con algún agente o es su primer contacto con nosotros?"
+    ],
+    [
+     "caller",
+     "Primer contacto. Soy Diego, mi número termina en 6631."
+    ],
+    [
+     "kate",
+     "Gracias, Diego. Registré su solicitud; el agente le llamará para confirmar la hora."
+    ],
+    [
+     "caller",
+     "Muy bien."
+    ],
+    [
+     "kate",
+     "¡Excelente! Que tenga un buen día."
+    ]
+   ],
+   "inbox": {
+    "caller": "Diego",
+    "last4": "6631",
+    "reason": "Solicitud de visita",
+    "summary": "Diego pidió ver 24 Oak Lane el sábado por la tarde; primer contacto. Kate registró la solicitud para el agente.",
+    "request": "Nuevo comprador interesado",
+    "appointment": {
+     "service": "Visita — 24 Oak Lane",
+     "preferred": "Sábado por la tarde"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "realestate"
+  },
+  "bakery-fr-ca": {
+   "industry": "bakery",
+   "lang": "fr-ca",
+   "business": "Maple Street Bakery (fictional)",
+   "title": "Un gâteau d’anniversaire",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Merci d’appeler Maple Street Bakery, ici Kate. Je suis la réceptionniste IA. Comment puis-je vous aider?"
+    ],
+    [
+     "caller",
+     "Bonjour! J’aimerais commander un gâteau de fête pour samedi."
+    ],
+    [
+     "kate",
+     "Avec plaisir! Les gâteaux personnalisés demandent quarante-huit heures d’avance, donc samedi, c’est parfait. Vous passez le chercher ou on vous le livre?"
+    ],
+    [
+     "caller",
+     "Je vais passer le chercher. Au chocolat, pour une vingtaine de personnes."
+    ],
+    [
+     "kate",
+     "Parfait : un gâteau au chocolat pour une vingtaine de personnes, à récupérer samedi. Votre nom et un numéro pour vous joindre?"
+    ],
+    [
+     "caller",
+     "Geneviève, mon numéro finit par 4417."
+    ],
+    [
+     "kate",
+     "Merci, Geneviève. J’ai noté votre demande de commande pour l’équipe; elle vous confirmera les détails et le prix. Autre chose?"
+    ],
+    [
+     "caller",
+     "C’est tout, merci!"
+    ],
+    [
+     "kate",
+     "Bienvenue! Bonne journée!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Geneviève",
+    "last4": "4417",
+    "reason": "Commande de gâteau personnalisé",
+    "summary": "Geneviève a demandé un gâteau au chocolat pour une vingtaine de personnes, à récupérer samedi. Kate a confirmé le délai de 48 heures et noté la demande.",
+    "request": "Commande : gâteau au chocolat, ~20 personnes, samedi",
+    "appointment": null,
+    "follow_up": "pending"
+   },
+   "scenario": "bakery"
+  },
+  "hvac-fr-ca": {
+   "industry": "hvac",
+   "lang": "fr-ca",
+   "business": "Northline Heating & Cooling (fictional)",
+   "title": "Plus de chauffage",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Merci d’appeler Northline Heating & Cooling, ici Kate. Je suis la réceptionniste IA. Comment puis-je vous aider?"
+    ],
+    [
+     "caller",
+     "Notre fournaise a lâché hier soir, pis la maison refroidit."
+    ],
+    [
+     "kate",
+     "Je suis désolée, c’est pas drôle par un matin froid. D’abord, sentez-vous une odeur de gaz?"
+    ],
+    [
+     "caller",
+     "Non, pas du tout."
+    ],
+    [
+     "kate",
+     "Parfait. Je peux noter une demande de visite d’un technicien. Quelle est l’adresse, et quand voudriez-vous la visite?"
+    ],
+    [
+     "caller",
+     "412 Birch Road. Aujourd’hui si possible, sinon demain matin."
+    ],
+    [
+     "kate",
+     "Merci. J’ai noté une demande de service pour le 412 Birch Road, aujourd’hui ou demain matin. L’équipe vous rappellera pour confirmer l’heure. Votre nom et votre numéro?"
+    ],
+    [
+     "caller",
+     "Martin, ça finit par 2290."
+    ],
+    [
+     "kate",
+     "Merci, Martin. Si jamais vous sentez une odeur de gaz, sortez de la maison et appelez votre fournisseur de gaz ou le 911. Restez au chaud!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Martin",
+    "last4": "2290",
+    "reason": "Fournaise en panne",
+    "summary": "Martin a signalé une fournaise en panne depuis la veille; aucune odeur de gaz. Kate a noté une demande de visite au 412 Birch Road, aujourd’hui ou demain matin.",
+    "request": "Demande de visite de service",
+    "appointment": {
+     "service": "Réparation de fournaise",
+     "preferred": "Aujourd’hui ou demain matin"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "hvac"
+  },
+  "dental-fr-ca": {
+   "industry": "dental",
+   "lang": "fr-ca",
+   "business": "Bright Harbor Dental (fictional)",
+   "title": "Un nettoyage pour nouvelle patiente",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Merci d’appeler Bright Harbor Dental, ici Kate. Je suis la réceptionniste IA. Comment puis-je vous aider?"
+    ],
+    [
+     "caller",
+     "Bonjour, je viens d’arriver dans le coin et j’aimerais prendre rendez-vous pour un nettoyage."
+    ],
+    [
+     "kate",
+     "Bienvenue! Je peux noter une demande de rendez-vous pour un nettoyage de nouvelle patiente. Quels jours ou quelles heures vous conviennent?"
+    ],
+    [
+     "caller",
+     "En semaine, le matin. Acceptez-vous l’assurance Sun Life?"
+    ],
+    [
+     "kate",
+     "Je ne voudrais pas vous donner une mauvaise information sur les assurances; je note votre question pour l’équipe, qui vous la confirmera en vous rappelant."
+    ],
+    [
+     "caller",
+     "Parfait. Je m’appelle Émilie, mon numéro finit par 8053."
+    ],
+    [
+     "kate",
+     "Merci, Émilie. J’ai noté votre demande de nettoyage en semaine le matin, avec votre question sur l’assurance. L’équipe vous contactera pour confirmer."
+    ],
+    [
+     "caller",
+     "Merci beaucoup."
+    ],
+    [
+     "kate",
+     "Ça me fait plaisir. Bienvenue dans le quartier!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Émilie",
+    "last4": "8053",
+    "reason": "Nettoyage, nouvelle patiente",
+    "summary": "Émilie, nouvelle patiente, souhaite un nettoyage en semaine le matin et demande si l’assurance Sun Life est acceptée. Kate a noté la demande et la question.",
+    "request": "Question pour l’équipe : assurance Sun Life acceptée?",
+    "appointment": {
+     "service": "Nettoyage, nouvelle patiente",
+     "preferred": "En semaine, le matin"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "dental"
+  },
+  "realestate-fr-ca": {
+   "industry": "realestate",
+   "lang": "fr-ca",
+   "business": "Cedar & Main Realty (fictional)",
+   "title": "Une demande de visite",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    [
+     "kate",
+     "Merci d’appeler Cedar & Main Realty, ici Kate. Je suis la réceptionniste IA. Comment puis-je vous aider?"
+    ],
+    [
+     "caller",
+     "J’ai vu votre maison sur Oak Lane, j’aimerais la visiter en fin de semaine."
+    ],
+    [
+     "kate",
+     "Avec plaisir. Je note une demande de visite pour le courtier. C’est bien la maison au 24 Oak Lane?"
+    ],
+    [
+     "caller",
+     "Oui, c’est ça. Samedi après-midi, ce serait idéal."
+    ],
+    [
+     "kate",
+     "Parfait : 24 Oak Lane, samedi après-midi. Travaillez-vous déjà avec un courtier, ou c’est votre premier contact avec nous?"
+    ],
+    [
+     "caller",
+     "Premier contact. Je m’appelle Olivier, mon numéro finit par 6631."
+    ],
+    [
+     "kate",
+     "Merci, Olivier. J’ai noté votre demande de visite; le courtier inscripteur vous rappellera pour confirmer l’heure."
+    ],
+    [
+     "caller",
+     "Super."
+    ],
+    [
+     "kate",
+     "Excellent! Bonne journée!"
+    ]
+   ],
+   "inbox": {
+    "caller": "Olivier",
+    "last4": "6631",
+    "reason": "Demande de visite",
+    "summary": "Olivier souhaite visiter le 24 Oak Lane samedi après-midi; premier contact. Kate a noté la demande pour le courtier inscripteur.",
+    "request": "Nouvel acheteur intéressé",
+    "appointment": {
+     "service": "Visite — 24 Oak Lane",
+     "preferred": "Samedi après-midi"
+    },
+    "follow_up": "pending"
+   },
+   "scenario": "realestate"
+  },
+  "hvac-urgent-en": {
+   "industry": "hvac",
+   "scenario": "hvac-urgent",
+   "lang": "en",
+   "business": "Comfort Heating & Cooling (fictional)",
+   "title": "No heat overnight, two young children",
+   "audio": "hvac-urgent-en.m4a",
+   "duration": 64,
+   "status": "verified",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Comfort Heating and Cooling, this is Kate. I'm the AI receptionist here. How can I help you this morning?",
+     "t": 0.34
+    },
+    {
+     "who": "caller",
+     "text": "Hi. Yes. Our furnace stopped sometime overnight. The house is freezing. I've got two little kids here, and I don't know what to do.",
+     "t": 7.96,
+     "mood": "worried",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I'm so sorry to hear that. First, do you smell any gas or have any carbon monoxide alarms sounding?",
+     "t": 17.03
+    },
+    {
+     "who": "caller",
+     "text": "No. No gas smell, and the alarms are quiet. 's just cold. The thermostat says fifty eight.",
+     "t": 25.48,
+     "mood": "worried",
+     "fx": [
+      "safety"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. Can I get your name, please?",
+     "t": 34.39
+    },
+    {
+     "who": "caller",
+     "text": "Marcus Reed.",
+     "t": 38.43
+    },
+    {
+     "who": "kate",
+     "text": "Thanks,",
+     "t": 39.73
+    },
+    {
+     "who": "caller",
+     "text": "Four hundred eighteen Birch Lane,",
+     "t": 39.61
+    },
+    {
+     "who": "kate",
+     "text": "Got it. What's the earliest time that works for you?",
+     "t": 41.95
+    },
+    {
+     "who": "caller",
+     "text": "Yes. The earlier, the better. I'll be home all day.",
+     "t": 46.73,
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I'll mark this as urgent. So, I've got a request for an urgent furnace repair for Marcus Reed at 418 Birch Lane, and you're available all day. The on-call team will call you back to confirm the visit time. Thanks for calling Comfort Heating and Cooling.",
+     "t": 50.24
+    }
+   ],
+   "inbox": {
+    "caller": "Marcus Reed",
+    "last4": "2291",
+    "reason": "No heat — furnace stopped overnight",
+    "urgency": "Urgent · no heat overnight, two young children at home",
+    "safety": "Screened: no gas smell, CO alarms quiet",
+    "summary": "Furnace stopped overnight at 418 Birch Lane; indoor temperature 58 °F. Two young children at home, no medical conditions. Caller available all day; asked for the earliest visit.",
+    "request": "Emergency furnace repair — earliest visit today (home all day)",
+    "team": {
+     "confirmed": "Emergency visit 8:00–10:00 today",
+     "dispatched": "Technician on the way · arrival window 8:00–10:00"
+    },
+    "summary_from_call": "Marcus Reed reported that his furnace stopped overnight and the home is 58°F with two young children present. Kate screened for gas/CO hazards, marked the furnace repair request urgent, and noted that Marcus is available all day at 418 Birch Lane for the on-call team to confirm a visit time."
+   },
+   "calendar": {
+    "slots": [
+     [
+      "7:00",
+      "busy"
+     ],
+     [
+      "8:00",
+      "free"
+     ],
+     [
+      "10:00",
+      "busy"
+     ],
+     [
+      "12:00",
+      "free"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "16:00",
+      "busy"
+     ]
+    ],
+    "pick": 1
+   },
+   "script_turns": [
+    {
+     "who": "kate",
+     "text": "Comfort Heating and Cooling, this is Kate. I'm the AI receptionist here. How can I help you this morning?"
+    },
+    {
+     "who": "caller",
+     "text": "Hi — yes — our furnace stopped sometime overnight. The house is freezing, I've got two little kids here, and I don't know what to do.",
+     "mood": "worried",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I'm so sorry — that's a really stressful way to wake up. I'm going to help you get someone out there. First, just to make sure everyone's safe: do you smell gas anywhere, or is a carbon monoxide alarm going off?"
+    },
+    {
+     "who": "caller",
+     "text": "No, no gas smell, and the alarms are quiet. It's just cold. The thermostat says fifty-eight.",
+     "mood": "worried",
+     "fx": [
+      "safety"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Okay, that's good to hear. If you ever do smell gas, leave the house right away and call 911 from outside. How old are the children, and does anyone at home have a health condition the cold could affect?"
+    },
+    {
+     "who": "caller",
+     "text": "They're four and seven. Nobody's sick. They're bundled up on the couch right now.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "That was exactly the right thing to do. Keep everyone in one room with blankets and warm layers — and please don't use the oven or a grill for heat. Can I get your name and the address where the furnace is?"
+    },
+    {
+     "who": "caller",
+     "text": "Marcus Reed. 418 Birch Lane.",
+     "mood": "calmer",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Thank you, Marcus — 418 Birch Lane. Our emergency technicians start at seven, and no-heat calls with young children go to the top of the list. I'm marking this urgent for the on-call team right now. Would first thing this morning work for you?"
+    },
+    {
+     "who": "caller",
+     "text": "Yes — the earlier the better. I'll be home all day.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. The team will call you shortly to confirm the visit time — at the number you're calling from, ending in 2291, right?"
+    },
+    {
+     "who": "caller",
+     "text": "That's right. Okay... thank you. I feel a lot better just having talked to someone.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "You're doing everything right, Marcus. Help is on the way. Stay warm, and call us back any time if anything changes."
+    },
+    {
+     "who": "caller",
+     "text": "I will. Thanks, Kate.",
+     "mood": "relieved"
+    }
+   ],
+   "recorded": {
+    "call_id": "call_3034ed02cfc89b00eb2a430570a",
+    "usd": 0.1328
+   },
+   "approved": "owner 2026-12-05"
+  },
+  "hvac-urgent-es-419": {
+   "industry": "hvac",
+   "scenario": "hvac-urgent",
+   "lang": "es-419",
+   "business": "Comfort Heating & Cooling (fictional)",
+   "title": "Sin calefacción en la madrugada, dos niños pequeños",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Comfort Heating and Cooling, le habla Kate, la recepcionista virtual con IA. ¿En qué le puedo ayudar esta mañana?"
+    },
+    {
+     "who": "caller",
+     "text": "Hola, sí… la calefacción se apagó en algún momento de la noche. La casa está helada, tengo dos niños chiquitos aquí y no sé qué hacer.",
+     "mood": "worried",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Lo siento mucho, qué manera tan angustiante de despertar. Le voy a ayudar a que alguien vaya lo antes posible. Primero, para asegurarnos de que todos estén bien: ¿huele a gas en algún lugar o está sonando alguna alarma de monóxido de carbono?"
+    },
+    {
+     "who": "caller",
+     "text": "No, no huele a gas y las alarmas no suenan. Solo hace mucho frío. El termostato marca cincuenta y ocho grados.",
+     "mood": "worried",
+     "fx": [
+      "safety"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Muy bien, qué bueno. Si en algún momento huele a gas, salgan de la casa de inmediato y llame al 911 desde afuera. ¿Qué edad tienen los niños, y alguien en casa tiene algún problema de salud que el frío pueda afectar?"
+    },
+    {
+     "who": "caller",
+     "text": "Tienen cuatro y siete años. Nadie está enfermo. Están en el sillón, bien tapaditos.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Hizo exactamente lo correcto. Manténganse todos en un mismo cuarto con cobijas y ropa abrigada, y por favor no use el horno ni un asador para calentar la casa. ¿Me da su nombre y la dirección donde está la calefacción?"
+    },
+    {
+     "who": "caller",
+     "text": "Miguel Torres. 418 Birch Lane.",
+     "mood": "calmer",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Gracias, Miguel: 418 Birch Lane. Nuestros técnicos de emergencia empiezan a las siete, y las llamadas sin calefacción con niños pequeños tienen prioridad. Estoy marcando su caso como urgente para el equipo de guardia ahora mismo. ¿Le funciona a primera hora de esta mañana?"
+    },
+    {
+     "who": "caller",
+     "text": "Sí, mientras más temprano, mejor. Voy a estar en casa todo el día.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Perfecto. El equipo le va a llamar en breve para confirmar la hora de la visita, al número desde el que llama, que termina en 2291, ¿verdad?"
+    },
+    {
+     "who": "caller",
+     "text": "Así es. Ay… gracias. Ya me siento mucho más tranquilo de haber hablado con alguien.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "Lo está haciendo muy bien, Miguel. La ayuda ya está en camino. Abríguense, y llámenos cuando quiera si algo cambia."
+    },
+    {
+     "who": "caller",
+     "text": "Así lo haré. Gracias, Kate.",
+     "mood": "relieved"
+    }
+   ],
+   "inbox": {
+    "caller": "Miguel Torres",
+    "last4": "2291",
+    "reason": "Sin calefacción: la calefacción se apagó en la noche",
+    "urgency": "Urgente · sin calefacción, niños de 4 y 7 años en casa",
+    "safety": "Verificado: no huele a gas, alarmas de CO sin sonar; se dieron indicaciones de seguridad",
+    "summary": "La calefacción se apagó durante la noche en 418 Birch Lane; 58 °F dentro de la casa. Dos niños pequeños, sin problemas de salud. Disponible todo el día; pidió la visita más temprana.",
+    "request": "Reparación de emergencia de la calefacción — a primera hora",
+    "team": {
+     "confirmed": "Visita de emergencia hoy de 8:00 a 10:00",
+     "dispatched": "Técnico en camino · llegada entre 8:00 y 10:00"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "7:00",
+      "busy"
+     ],
+     [
+      "8:00",
+      "free"
+     ],
+     [
+      "10:00",
+      "busy"
+     ],
+     [
+      "12:00",
+      "free"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "16:00",
+      "busy"
+     ]
+    ],
+    "pick": 1
+   }
+  },
+  "hvac-urgent-fr-ca": {
+   "industry": "hvac",
+   "scenario": "hvac-urgent",
+   "lang": "fr-ca",
+   "business": "Comfort Heating & Cooling (fictional)",
+   "title": "Plus de chauffage pendant la nuit, deux jeunes enfants",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Comfort Heating and Cooling, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider ce matin?"
+    },
+    {
+     "who": "caller",
+     "text": "Bonjour, oui… notre fournaise a arrêté pendant la nuit. La maison est glaciale, j'ai deux jeunes enfants ici, et je ne sais pas quoi faire.",
+     "mood": "worried",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Je suis vraiment désolée, c'est une façon bien stressante de se réveiller. Je vais vous aider à faire venir quelqu'un. D'abord, pour m'assurer que tout le monde est en sécurité : sentez-vous une odeur de gaz, ou un avertisseur de monoxyde de carbone sonne-t-il?"
+    },
+    {
+     "who": "caller",
+     "text": "Non, aucune odeur de gaz, et les avertisseurs ne sonnent pas. C'est juste froid. Le thermostat indique quatorze degrés.",
+     "mood": "worried",
+     "fx": [
+      "safety"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "D'accord, c'est rassurant. Si jamais vous sentez une odeur de gaz, sortez immédiatement de la maison et appelez le 911 de l'extérieur. Quel âge ont les enfants, et est-ce que quelqu'un à la maison a un problème de santé que le froid pourrait aggraver?"
+    },
+    {
+     "who": "caller",
+     "text": "Ils ont quatre et sept ans. Personne n'est malade. Ils sont emmitouflés sur le divan.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Vous avez exactement fait ce qu'il fallait. Gardez tout le monde dans une même pièce avec des couvertures et des vêtements chauds, et surtout, n'utilisez pas le four ni un barbecue pour chauffer. Puis-je avoir votre nom et l'adresse où se trouve la fournaise?"
+    },
+    {
+     "who": "caller",
+     "text": "Marc Tremblay. 418, rue des Bouleaux.",
+     "mood": "calmer",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Merci, Marc : 418, rue des Bouleaux. Nos techniciens d'urgence commencent à sept heures, et les appels sans chauffage avec de jeunes enfants passent en priorité. J'indique tout de suite que c'est urgent pour l'équipe de garde. Est-ce que tôt ce matin vous conviendrait?"
+    },
+    {
+     "who": "caller",
+     "text": "Oui, le plus tôt possible. Je suis à la maison toute la journée.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Parfait. L'équipe va vous rappeler sous peu pour confirmer l'heure de la visite, au numéro d'où vous appelez, qui se termine par 2291, c'est bien ça?"
+    },
+    {
+     "who": "caller",
+     "text": "C'est ça. Bon… merci. Je me sens déjà beaucoup mieux d'avoir parlé à quelqu'un.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "Vous faites tout ce qu'il faut, Marc. L'aide s'en vient. Restez au chaud, et rappelez-nous en tout temps si quelque chose change."
+    },
+    {
+     "who": "caller",
+     "text": "Promis. Merci, Kate.",
+     "mood": "relieved"
+    }
+   ],
+   "inbox": {
+    "caller": "Marc Tremblay",
+    "last4": "2291",
+    "reason": "Pas de chauffage : fournaise arrêtée pendant la nuit",
+    "urgency": "Urgent · pas de chauffage, enfants de 4 et 7 ans à la maison",
+    "safety": "Vérifié : aucune odeur de gaz, avertisseurs de CO silencieux; consignes de sécurité données",
+    "summary": "Fournaise arrêtée pendant la nuit au 418, rue des Bouleaux; 14 °C à l'intérieur. Deux jeunes enfants, aucun problème de santé. Disponible toute la journée; souhaite la visite la plus tôt possible.",
+    "request": "Réparation d'urgence de la fournaise — tôt ce matin",
+    "team": {
+     "confirmed": "Visite d'urgence aujourd'hui, 8 h à 10 h",
+     "dispatched": "Technicien en route · arrivée entre 8 h et 10 h"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "7:00",
+      "busy"
+     ],
+     [
+      "8:00",
+      "free"
+     ],
+     [
+      "10:00",
+      "busy"
+     ],
+     [
+      "12:00",
+      "free"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "16:00",
+      "busy"
+     ]
+    ],
+    "pick": 1
+   }
+  },
+  "bakery-wedding-en": {
+   "industry": "bakery",
+   "scenario": "bakery-wedding",
+   "lang": "en",
+   "business": "Sweet Moments Bakery (fictional)",
+   "title": "Wedding cake canceled two weeks before the wedding",
+   "audio": "bakery-wedding-en.m4a",
+   "duration": 91,
+   "status": "verified",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Sweet Moments Bakery, this is Kate. I'm the AI receptionist here. How can I help?",
+     "t": 0.28
+    },
+    {
+     "who": "caller",
+     "text": "Hi. I'm sorry. I'm a bit of a mess. My wedding is in two weeks and our cake baker just canceled on us. I don't know who else to call.",
+     "t": 7.24,
+     "mood": "distressed",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I'm so sorry to hear that. We can definitely help with rush wedding orders within three weeks, so let's see what we can do. When's the big day?",
+     "t": 17.72
+    },
+    {
+     "who": "caller",
+     "text": "Saturday, the twenty first,",
+     "t": 28.82,
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. How many guests are you expecting?",
+     "t": 31.88
+    },
+    {
+     "who": "caller",
+     "text": "Around one hundred and twenty",
+     "t": 36.53,
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "And for the design and flavors, do you have anything in mind?",
+     "t": 39.22
+    },
+    {
+     "who": "caller",
+     "text": "Three tiers. White with fresh flowers. Lemon with raspberry filling, I still have the sketch from the other baker.",
+     "t": 44.28,
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "That sounds lovely. When would you like to come in for a consultation? We usually do those on weekday afternoons.",
+     "t": 51.91
+    },
+    {
+     "who": "caller",
+     "text": "Tuesday or Wednesday afternoon would be perfect.",
+     "t": 59.36,
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Okay, so, could I get your name?",
+     "t": 62.69
+    },
+    {
+     "who": "caller",
+     "text": "Elena Martinez. This number ending in six zero three four.",
+     "t": 66.35,
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. So, just to make sure I've got everything, you're looking for a three-tier lemon and raspberry wedding cake for one hundred and twenty guests on Saturday the twenty-first. You've got a sketch ready and would like a consultation this Tuesday or Wednesday afternoon. I've recorded all of that for our team, and they'll give you a call back to confirm a time. Thanks for calling Sweet Moments Bakery, Elena. Have a wonderful day!",
+     "t": 71.5
+    }
+   ],
+   "inbox": {
+    "caller": "Elena Martínez",
+    "last4": "6034",
+    "reason": "Wedding cake — previous baker canceled",
+    "urgency": "Priority · wedding on Saturday the 21st (two weeks)",
+    "summary": "Previous baker canceled. Three tiers, white with fresh flowers; lemon cake with raspberry filling; about 120 guests. Caller has the original sketch and will bring it.",
+    "request": "Priority cake consultation — Tuesday or Wednesday afternoon",
+    "team": {
+     "confirmed": "Cake consultation Tuesday 14:00 with the cake designer"
+    },
+    "summary_from_call": "Elena Martinez called urgently after her wedding cake baker canceled two weeks before her wedding. She requested a three-tier white cake with fresh flowers, lemon cake and raspberry filling for about 120 guests on Saturday the 21st, and asked for a Tuesday or Wednesday afternoon consultation."
+   },
+   "calendar": {
+    "slots": [
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "15:00",
+      "busy"
+     ],
+     [
+      "16:00",
+      "free"
+     ]
+    ],
+    "pick": 1
+   },
+   "script_turns": [
+    {
+     "who": "kate",
+     "text": "Sweet Moments Bakery, this is Kate. I'm the AI receptionist here. How can I help?"
+    },
+    {
+     "who": "caller",
+     "text": "Hi… I'm sorry, I'm a bit of a mess. My wedding is in two weeks, and our cake baker just canceled on us. I don't know who else to call.",
+     "mood": "distressed",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Oh, I'm so sorry — two weeks before your wedding, that's awful news. Take a breath; you called the right place. Let me ask a few questions so our cake designer has everything she needs. What's the date of the wedding?"
+    },
+    {
+     "who": "caller",
+     "text": "Saturday the twenty-first.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "And about how many guests will the cake need to serve?"
+    },
+    {
+     "who": "caller",
+     "text": "Around one hundred and twenty.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Thank you. Do you already have a design in mind — flavors, tiers, anything from the original order you'd like to keep?"
+    },
+    {
+     "who": "caller",
+     "text": "Three tiers, white with fresh flowers. Lemon with raspberry filling. I still have the sketch from the other baker.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "That sounds beautiful, and the sketch will really help — please bring it along. Wedding cakes are designed in a consultation with our cake designer, and I'm flagging yours as a priority because of your date. Would a weekday afternoon work for you to come in?"
+    },
+    {
+     "who": "caller",
+     "text": "Tuesday or Wednesday afternoon would be perfect.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Perfect. May I have your name and the best number to reach you?"
+    },
+    {
+     "who": "caller",
+     "text": "Elena Martínez — this number, ending in 6034.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Thank you, Elena. I've recorded a priority consultation request for Tuesday or Wednesday afternoon, with your date, guest count, design and flavors. The team will call you to confirm the time — usually the same day."
+    },
+    {
+     "who": "caller",
+     "text": "Thank you. Honestly, you've made me feel so much better.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "I'm so glad. Your wedding is going to be lovely — and so is your cake. Congratulations, Elena."
+    }
+   ],
+   "recorded": {
+    "call_id": "call_aebdf26f478d77b91c3df6964d4",
+    "usd": 0.1818
+   },
+   "approved": "owner 2026-12-05"
+  },
+  "bakery-wedding-es-419": {
+   "industry": "bakery",
+   "scenario": "bakery-wedding",
+   "lang": "es-419",
+   "business": "Sweet Moments Bakery (fictional)",
+   "title": "Le cancelaron el pastel de bodas a dos semanas de la boda",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Sweet Moments Bakery, le habla Kate, la recepcionista virtual con IA. ¿En qué le puedo ayudar?"
+    },
+    {
+     "who": "caller",
+     "text": "Hola… perdón, estoy hecha un desastre. Me caso en dos semanas y la pastelería que nos iba a hacer el pastel nos acaba de cancelar. No sé a quién más llamar.",
+     "mood": "distressed",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Ay, cuánto lo siento. A dos semanas de su boda, qué noticia tan difícil. Respire tranquila, llamó al lugar indicado. Le voy a hacer unas preguntas para que nuestra diseñadora de pasteles tenga todo lo que necesita. ¿Qué fecha es la boda?"
+    },
+    {
+     "who": "caller",
+     "text": "El sábado veintiuno.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "¿Y para cuántos invitados más o menos sería el pastel?"
+    },
+    {
+     "who": "caller",
+     "text": "Unos ciento veinte.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Gracias. ¿Ya tiene un diseño en mente? Sabores, pisos, algo del pedido original que quiera conservar."
+    },
+    {
+     "who": "caller",
+     "text": "Tres pisos, blanco con flores naturales. De limón con relleno de frambuesa. Todavía tengo el boceto de la otra pastelería.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Suena precioso, y el boceto va a ayudar muchísimo; por favor tráigalo. Los pasteles de boda se diseñan en una consulta con nuestra diseñadora, y voy a marcar la suya como prioritaria por la fecha. ¿Le quedaría bien venir una tarde entre semana?"
+    },
+    {
+     "who": "caller",
+     "text": "El martes o el miércoles en la tarde sería perfecto.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Perfecto. ¿Me da su nombre y el mejor número para comunicarnos con usted?"
+    },
+    {
+     "who": "caller",
+     "text": "Valeria Gómez. Este mismo número, que termina en 6034.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Gracias, Valeria. Registré una solicitud de consulta prioritaria para el martes o miércoles en la tarde, con la fecha, el número de invitados, el diseño y los sabores. El equipo le va a llamar para confirmar la hora, normalmente el mismo día."
+    },
+    {
+     "who": "caller",
+     "text": "Muchas gracias. De verdad, me hizo sentir mucho mejor.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "Me alegra muchísimo. Su boda va a ser hermosa, y su pastel también. ¡Muchas felicidades, Valeria!"
+    }
+   ],
+   "inbox": {
+    "caller": "Valeria Gómez",
+    "last4": "6034",
+    "reason": "Pastel de bodas: la pastelería anterior canceló",
+    "urgency": "Prioritario · boda el sábado 21 (en dos semanas)",
+    "summary": "La pastelería anterior canceló. Tres pisos, blanco con flores naturales; pastel de limón con relleno de frambuesa; unos 120 invitados. Traerá el boceto original.",
+    "request": "Consulta prioritaria de pastel — martes o miércoles en la tarde",
+    "team": {
+     "confirmed": "Consulta de pastel el martes a las 14:00 con la diseñadora"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "15:00",
+      "busy"
+     ],
+     [
+      "16:00",
+      "free"
+     ]
+    ],
+    "pick": 1
+   }
+  },
+  "bakery-wedding-fr-ca": {
+   "industry": "bakery",
+   "scenario": "bakery-wedding",
+   "lang": "fr-ca",
+   "business": "Sweet Moments Bakery (fictional)",
+   "title": "Gâteau de mariage annulé deux semaines avant le mariage",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Sweet Moments Bakery, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider?"
+    },
+    {
+     "who": "caller",
+     "text": "Bonjour… excusez-moi, je suis toute à l'envers. Je me marie dans deux semaines, et notre pâtissier vient d'annuler notre gâteau. Je ne sais plus qui appeler.",
+     "mood": "distressed",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Oh, je suis vraiment désolée. Deux semaines avant votre mariage, c'est une bien mauvaise nouvelle. Prenez une grande respiration, vous êtes au bon endroit. Je vais vous poser quelques questions pour que notre designer de gâteaux ait tout ce qu'il lui faut. Quelle est la date du mariage?"
+    },
+    {
+     "who": "caller",
+     "text": "Le samedi vingt et un.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Et le gâteau devra servir combien d'invités, environ?"
+    },
+    {
+     "who": "caller",
+     "text": "Autour de cent vingt.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Merci. Avez-vous déjà une idée du design? Les saveurs, les étages, quelque chose de la commande originale que vous aimeriez garder?"
+    },
+    {
+     "who": "caller",
+     "text": "Trois étages, blanc avec des fleurs fraîches. Citron avec une garniture aux framboises. J'ai encore le croquis de l'autre pâtissier.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Ça s'annonce magnifique, et le croquis va beaucoup aider, apportez-le. Les gâteaux de mariage se conçoivent lors d'une consultation avec notre designer, et j'indique que la vôtre est prioritaire à cause de la date. Est-ce qu'un après-midi de semaine vous conviendrait?"
+    },
+    {
+     "who": "caller",
+     "text": "Mardi ou mercredi après-midi, ce serait parfait.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Parfait. Puis-je avoir votre nom et le meilleur numéro pour vous joindre?"
+    },
+    {
+     "who": "caller",
+     "text": "Émilie Gagnon, à ce numéro-ci, qui se termine par 6034.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Merci, Émilie. J'ai noté une demande de consultation prioritaire pour mardi ou mercredi après-midi, avec la date, le nombre d'invités, le design et les saveurs. L'équipe vous rappellera pour confirmer l'heure, habituellement la journée même."
+    },
+    {
+     "who": "caller",
+     "text": "Merci. Honnêtement, vous m'avez fait beaucoup de bien.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "J'en suis ravie. Votre mariage sera magnifique, et votre gâteau aussi. Toutes mes félicitations, Émilie!"
+    }
+   ],
+   "inbox": {
+    "caller": "Émilie Gagnon",
+    "last4": "6034",
+    "reason": "Gâteau de mariage : le pâtissier précédent a annulé",
+    "urgency": "Prioritaire · mariage le samedi 21 (dans deux semaines)",
+    "summary": "Le pâtissier précédent a annulé. Trois étages, blanc avec fleurs fraîches; gâteau au citron, garniture aux framboises; environ 120 invités. Apportera le croquis original.",
+    "request": "Consultation prioritaire pour le gâteau — mardi ou mercredi après-midi",
+    "team": {
+     "confirmed": "Consultation gâteau mardi 14 h avec la designer"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "14:00",
+      "free"
+     ],
+     [
+      "15:00",
+      "busy"
+     ],
+     [
+      "16:00",
+      "free"
+     ]
+    ],
+    "pick": 1
+   }
+  },
+  "legal-deadline-en": {
+   "industry": "legal",
+   "scenario": "legal-deadline",
+   "lang": "en",
+   "business": "Summit Legal Services (fictional)",
+   "title": "A lawsuit deadline next Friday",
+   "audio": "legal-deadline-en.m4a",
+   "duration": 95,
+   "status": "verified",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Summit Legal Services, this is Kate. I'm the AI receptionist here. How can I help you today?",
+     "t": 0.27
+    },
+    {
+     "who": "caller",
+     "text": "Hi. I I got a letter saying I have to respond to a lawsuit, and I think the deadline is next Friday. I've never dealt with anything like this. Don't even know if I'm calling the right place.",
+     "t": 7.4,
+     "mood": "worried",
+     "fx": [
+      "reason",
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I'm sorry to hear that. We do handle civil litigation, so you've called the right place. Since you have a deadline, let's get some details. What's the",
+     "t": 19.69
+    },
+    {
+     "who": "caller",
+     "text": "It's about a",
+     "t": 30.55
+    },
+    {
+     "who": "kate",
+     "text": "type of matter?",
+     "t": 30.49
+    },
+    {
+     "who": "caller",
+     "text": "contract. A client says I didn't finish a renovation job.",
+     "t": 31.35,
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Got it. Just a heads up, please don't share any specific case details over the phone, as the attorney will discuss those with you in confidence. You mentioned a deadline of next Friday—is that correct?",
+     "t": 35.82
+    },
+    {
+     "who": "caller",
+     "text": "Friday the thirteenth,",
+     "t": 48.63,
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. To make sure there aren't any conflicts, could you tell me the name of the other party involved?",
+     "t": 50.58
+    },
+    {
+     "who": "caller",
+     "text": "Harborview properties.",
+     "t": 57.42,
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. Would you prefer your consultation to be in person or by video?",
+     "t": 58.96
+    },
+    {
+     "who": "caller",
+     "text": "Video, if possible, tomorrow would be ideal.",
+     "t": 64.86,
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Okay, so, what time tomorrow works best for you?",
+     "t": 68.56
+    },
+    {
+     "who": "caller",
+     "text": "Ten in the morning would be great.",
+     "t": 72.97,
+     "mood": "hopeful"
+    },
+    {
+     "who": "kate",
+     "text": "And finally, may I have your name?",
+     "t": 75.22
+    },
+    {
+     "who": "caller",
+     "text": "Daniel Okafor. This number, it ends in eight eight one o.",
+     "t": 78.83,
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Thanks for that. I've recorded your request for a video consultation tomorrow at ten for a contract matter involving Harborview Properties, and the intake team will call you back at this number to confirm the time. Thanks for calling Summit Legal Services.",
+     "t": 84.01
+    }
+   ],
+   "inbox": {
+    "caller": "Daniel Okafor",
+    "last4": "8810",
+    "reason": "New client — responding to a lawsuit",
+    "urgency": "Time-sensitive · response deadline Friday the 13th",
+    "summary": "Contract dispute: a client alleges an unfinished renovation job. Opposing party for the conflict check: Harborview Properties. Caller has the letter and will bring it. No legal advice given.",
+    "request": "Attorney consultation by video — tomorrow",
+    "team": {
+     "confirmed": "Video consultation tomorrow 10:30 with an attorney (after conflict check)"
+    },
+    "summary_from_call": "Daniel Okafor called about a lawsuit alleging he failed to complete a renovation contract, with a response deadline of Friday the 13th. Kate recorded his request for a video consultation tomorrow at 10 AM and said the intake team would call to confirm."
+   },
+   "calendar": {
+    "slots": [
+     [
+      "9:00",
+      "busy"
+     ],
+     [
+      "10:30",
+      "free"
+     ],
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "15:30",
+      "free"
+     ]
+    ],
+    "pick": 1
+   },
+   "script_turns": [
+    {
+     "who": "kate",
+     "text": "Summit Legal Services, this is Kate. I'm the AI receptionist here. How can I help you today?"
+    },
+    {
+     "who": "caller",
+     "text": "Hi. I, uh — I got a letter saying I have to respond to a lawsuit, and I think the deadline is next Friday. I've never dealt with anything like this. I don't even know if I'm calling the right place.",
+     "mood": "anxious",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "I can hear this is worrying, and I'm glad you called. I can't give legal advice myself, but I can get you in front of one of our attorneys as quickly as possible. So the attorney is prepared, may I ask a few basic questions?"
+    },
+    {
+     "who": "caller",
+     "text": "Yes, of course.",
+     "mood": "anxious"
+    },
+    {
+     "who": "kate",
+     "text": "What kind of matter is it — for example a contract dispute, a landlord issue, or an employment matter?"
+    },
+    {
+     "who": "caller",
+     "text": "It's about a contract — a client says I didn't finish a renovation job.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Thank you. And the deadline on the letter — what date does it show?"
+    },
+    {
+     "who": "caller",
+     "text": "Friday the thirteenth.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Got it. Please keep that letter somewhere safe and bring it to the consultation. For our conflict check, what's the name of the person or company on the other side?"
+    },
+    {
+     "who": "caller",
+     "text": "Harborview Properties.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Thank you. You don't need to tell me anything more about the case — the attorney will go through the details with you in confidence. Because of your deadline, I'm marking this as time-sensitive. Would you prefer to meet in person or by video?"
+    },
+    {
+     "who": "caller",
+     "text": "Video, if possible. Tomorrow would be ideal.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Understood. May I have your full name and a good number to reach you?"
+    },
+    {
+     "who": "caller",
+     "text": "Daniel Okafor. This number — it ends in 8810.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Thank you, Daniel. I've recorded a time-sensitive video consultation request for tomorrow, with your deadline of Friday the thirteenth. Our intake team will call you to confirm a time with an attorney."
+    },
+    {
+     "who": "caller",
+     "text": "Okay. That's… a big relief. Thank you.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "You're welcome. You've taken the right step today, Daniel. Talk soon."
+    }
+   ],
+   "recorded": {
+    "call_id": "call_0db63e0e9a9bb1fb2c718307ea1",
+    "usd": 0.18705
+   },
+   "approved": "owner 2026-12-05"
+  },
+  "legal-deadline-es-419": {
+   "industry": "legal",
+   "scenario": "legal-deadline",
+   "lang": "es-419",
+   "business": "Summit Legal Services (fictional)",
+   "title": "Un plazo para responder a una demanda el próximo viernes",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Summit Legal Services, le habla Kate, la recepcionista virtual con IA. ¿En qué le puedo ayudar hoy?"
+    },
+    {
+     "who": "caller",
+     "text": "Hola. Este… recibí una carta que dice que tengo que responder a una demanda, y creo que el plazo vence el próximo viernes. Nunca me había pasado algo así. Ni siquiera sé si estoy llamando al lugar correcto.",
+     "mood": "anxious",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Entiendo que esto le preocupa, y qué bueno que llamó. Yo no puedo dar asesoría legal, pero sí puedo ayudarle a hablar con uno de nuestros abogados lo antes posible. Para que el abogado llegue preparado, ¿le puedo hacer unas preguntas básicas?"
+    },
+    {
+     "who": "caller",
+     "text": "Sí, claro.",
+     "mood": "anxious"
+    },
+    {
+     "who": "kate",
+     "text": "¿De qué tipo de asunto se trata? Por ejemplo, un problema de contrato, con un arrendador o un tema laboral."
+    },
+    {
+     "who": "caller",
+     "text": "Es por un contrato. Un cliente dice que no terminé un trabajo de remodelación.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Gracias. ¿Y qué fecha aparece en la carta como plazo?"
+    },
+    {
+     "who": "caller",
+     "text": "El viernes trece.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Muy bien. Guarde esa carta en un lugar seguro y tráigala a la consulta. Para nuestra revisión de conflictos de interés, ¿cuál es el nombre de la persona o empresa de la otra parte?"
+    },
+    {
+     "who": "caller",
+     "text": "Harborview Properties.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Gracias. No necesita contarme nada más del caso; el abogado lo revisará con usted de forma confidencial. Por el plazo, voy a marcar su caso como urgente. ¿Prefiere reunirse en persona o por videollamada?"
+    },
+    {
+     "who": "caller",
+     "text": "Por videollamada, si se puede. Mañana sería ideal.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Entendido. ¿Me da su nombre completo y un buen número para comunicarnos con usted?"
+    },
+    {
+     "who": "caller",
+     "text": "Andrés Rojas. Este número, termina en 8810.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Gracias, Andrés. Registré una solicitud urgente de consulta por videollamada para mañana, con su plazo del viernes trece. Nuestro equipo de admisión le va a llamar para confirmar la hora con un abogado."
+    },
+    {
+     "who": "caller",
+     "text": "Está bien. Uf… qué alivio. Gracias.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "Con mucho gusto. Hoy dio el paso correcto, Andrés. Hasta pronto."
+    }
+   ],
+   "inbox": {
+    "caller": "Andrés Rojas",
+    "last4": "8810",
+    "reason": "Cliente nuevo — responder a una demanda",
+    "urgency": "Urgente · plazo de respuesta el viernes 13",
+    "summary": "Disputa de contrato: un cliente alega que no se terminó una remodelación. Parte contraria para la revisión de conflictos: Harborview Properties. Traerá la carta. No se dio asesoría legal.",
+    "request": "Consulta con abogado por videollamada — mañana",
+    "team": {
+     "confirmed": "Videollamada mañana a las 10:30 con un abogado (tras la revisión de conflictos)"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "9:00",
+      "busy"
+     ],
+     [
+      "10:30",
+      "free"
+     ],
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "15:30",
+      "free"
+     ]
+    ],
+    "pick": 1
+   }
+  },
+  "legal-deadline-fr-ca": {
+   "industry": "legal",
+   "scenario": "legal-deadline",
+   "lang": "fr-ca",
+   "business": "Summit Legal Services (fictional)",
+   "title": "Une poursuite à laquelle répondre d'ici vendredi prochain",
+   "audio": null,
+   "duration": null,
+   "status": "script",
+   "turns": [
+    {
+     "who": "kate",
+     "text": "Summit Legal Services, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider aujourd'hui?"
+    },
+    {
+     "who": "caller",
+     "text": "Bonjour. Euh… j'ai reçu une lettre qui dit que je dois répondre à une poursuite, et je pense que le délai est vendredi prochain. Je n'ai jamais vécu ça. Je ne sais même pas si j'appelle à la bonne place.",
+     "mood": "anxious",
+     "fx": [
+      "reason"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Je comprends que c'est inquiétant, et je suis contente que vous ayez appelé. Je ne peux pas donner de conseils juridiques moi-même, mais je peux vous mettre en contact avec un de nos avocats le plus rapidement possible. Pour que l'avocat soit bien préparé, puis-je vous poser quelques questions de base?"
+    },
+    {
+     "who": "caller",
+     "text": "Oui, bien sûr.",
+     "mood": "anxious"
+    },
+    {
+     "who": "kate",
+     "text": "De quel type de dossier s'agit-il? Par exemple, un litige contractuel, un problème avec un propriétaire ou une question d'emploi?"
+    },
+    {
+     "who": "caller",
+     "text": "C'est un contrat. Un client dit que je n'ai pas terminé des travaux de rénovation.",
+     "mood": "worried"
+    },
+    {
+     "who": "kate",
+     "text": "Merci. Et quelle date est indiquée comme délai dans la lettre?"
+    },
+    {
+     "who": "caller",
+     "text": "Le vendredi treize.",
+     "mood": "worried",
+     "fx": [
+      "urgency"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Très bien. Gardez cette lettre en lieu sûr et apportez-la à la consultation. Pour notre vérification de conflits d'intérêts, quel est le nom de la personne ou de l'entreprise de l'autre partie?"
+    },
+    {
+     "who": "caller",
+     "text": "Harborview Properties.",
+     "mood": "calmer",
+     "fx": [
+      "summary"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Merci. Vous n'avez pas besoin de m'en dire plus sur le dossier; l'avocat en discutera avec vous en toute confidentialité. Étant donné le délai, j'indique que c'est urgent. Préférez-vous une rencontre en personne ou par vidéo?"
+    },
+    {
+     "who": "caller",
+     "text": "Par vidéo, si possible. Demain, ce serait idéal.",
+     "mood": "hopeful",
+     "fx": [
+      "request"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Compris. Puis-je avoir votre nom complet et un bon numéro pour vous joindre?"
+    },
+    {
+     "who": "caller",
+     "text": "Julien Bouchard. Ce numéro-ci, qui se termine par 8810.",
+     "mood": "hopeful",
+     "fx": [
+      "caller"
+     ]
+    },
+    {
+     "who": "kate",
+     "text": "Merci, Julien. J'ai noté une demande urgente de consultation par vidéo pour demain, avec votre délai du vendredi treize. Notre équipe d'accueil vous rappellera pour confirmer l'heure avec un avocat."
+    },
+    {
+     "who": "caller",
+     "text": "D'accord. Ouf… quel soulagement. Merci.",
+     "mood": "relieved"
+    },
+    {
+     "who": "kate",
+     "text": "Ça me fait plaisir. Vous avez fait le bon geste aujourd'hui, Julien. À bientôt."
+    }
+   ],
+   "inbox": {
+    "caller": "Julien Bouchard",
+    "last4": "8810",
+    "reason": "Nouveau client — répondre à une poursuite",
+    "urgency": "Urgent · délai de réponse le vendredi 13",
+    "summary": "Litige contractuel : un client allègue des travaux de rénovation non terminés. Autre partie pour la vérification de conflits : Harborview Properties. Apportera la lettre. Aucun conseil juridique donné.",
+    "request": "Consultation avec un avocat par vidéo — demain",
+    "team": {
+     "confirmed": "Consultation vidéo demain 10 h 30 avec un avocat (après vérification des conflits)"
+    }
+   },
+   "calendar": {
+    "slots": [
+     [
+      "9:00",
+      "busy"
+     ],
+     [
+      "10:30",
+      "free"
+     ],
+     [
+      "13:00",
+      "busy"
+     ],
+     [
+      "15:30",
+      "free"
+     ]
+    ],
+    "pick": 1
+   }
+  }
+ },
+ "scenarios": {
+  "hvac": [
+   "hvac-urgent",
+   "hvac"
+  ],
+  "bakery": [
+   "bakery-wedding",
+   "bakery"
+  ],
+  "legal": [
+   "legal-deadline"
+  ],
+  "dental": [
+   "dental"
+  ],
+  "realestate": [
+   "realestate"
+  ]
+ }
+}

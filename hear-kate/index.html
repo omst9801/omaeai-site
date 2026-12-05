@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hear Kate in Action | OmaeAI</title>
+<meta name="description" content="More than answering calls. See how Kate, the AI receptionist by OmaeAI, handles real moments: a family without heat, a wedding cake emergency, a legal deadline.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--bg:#07131f;--panel:#0d1d2b;--line:rgba(190,224,235,.13);--line2:rgba(190,224,235,.22);--text:#f5fbff;--muted:#a7b7c7;--soft:#d9e7ef;--mint:#b8f4dd;--mint2:#72eed4;--warm:#f7d8b2;--alert:#ff9c8c;--ink:#06202a;--max:1240px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}   /* the player only exists for an approved recording */
+html,body{margin:0;background:radial-gradient(1200px 600px at 12% -15%,#14404a 0%,transparent 60%),radial-gradient(900px 500px at 100% 10%,#0f3340 0%,transparent 60%),var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100%}
+a{color:var(--mint)}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+header.top{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{color:var(--text);text-decoration:none;font-weight:800;letter-spacing:.02em;font-size:21px}
+.brand span{color:var(--mint)}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--ink);font-weight:800;text-decoration:none;border-radius:50px;padding:11px 22px;font-size:15px;box-shadow:0 10px 30px #72eed433;transition:transform .15s,box-shadow .15s;white-space:nowrap}
+.cta:hover{transform:translateY(-1px);box-shadow:0 14px 36px #72eed455}
+.cta svg{width:16px;height:16px}
+/* ---------- hero: compact, portrait unchanged (same image, smaller frame) */
+.hero{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;padding:0 0 14px}
+.eyebrow{font-size:11px;letter-spacing:.19em;color:var(--mint);font-weight:750;margin:0 0 8px}
+h1{font-size:clamp(34px,4.2vw,56px);line-height:1.02;letter-spacing:-.045em;margin:0 0 8px}
+.second{font-size:clamp(18px,1.8vw,24px);line-height:1.3;letter-spacing:-.015em;color:var(--mint);margin:0 0 14px;font-weight:650}
+.trio{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.trio li{display:flex;align-items:center;gap:8px;border:1px solid #b8f4dd3d;background:#b8f4dd10;border-radius:50px;padding:6px 14px 6px 8px;font-weight:650;font-size:14px;opacity:0;transform:translateY(6px);animation:rise .6s forwards}
+.trio li b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--ink);font-size:11px}
+.trio li:nth-child(2){animation-delay:.2s}.trio li:nth-child(3){animation-delay:.4s}
+@keyframes rise{to{opacity:1;transform:none}}
+.portrait{position:relative;width:230px;height:230px;border:1px solid #7db2ad66;border-radius:22px;overflow:hidden;background:#223b47;box-shadow:0 30px 90px #0008}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:45% 22%;display:block}
+.portrait:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#07131fee)}
+.portrait p{position:absolute;left:16px;bottom:12px;z-index:1;margin:0;font-size:12px;color:#e6f1ef}
+.portrait strong{display:block;font-size:28px;letter-spacing:-.04em;line-height:1}
+.live{position:absolute;top:12px;left:12px;z-index:1;display:none;align-items:center;gap:7px;background:#07131fcc;border:1px solid var(--line);border-radius:50px;padding:5px 11px;font-size:12px;font-weight:700}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--mint2);animation:pulse 1.4s infinite}
+body.calling .live{display:inline-flex}
+body.calling .portrait{box-shadow:0 0 0 2px #72eed488,0 30px 90px #0008}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #72eed4aa}70%{box-shadow:0 0 0 9px #72eed400}100%{box-shadow:0 0 0 0 #72eed400}}
+/* ---------- selector bar */
+.bar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 22px;padding:12px 14px;border:1px solid var(--line);border-radius:18px;background:#0b1a27cc;margin-bottom:14px}
+.bar h2{font-size:10.5px;letter-spacing:.16em;color:var(--soft);margin:0 0 7px;font-weight:700}
+.tiles,.chips{display:flex;flex-wrap:wrap;gap:8px}
+.tile{display:flex;align-items:center;gap:8px;border:1px solid #536c76;background:#0e2131;border-radius:12px;padding:8px 13px 8px 9px;font-size:14px;cursor:pointer;transition:all .2s}
+.tile svg{width:22px;height:22px;flex:none;color:var(--mint)}
+.tile:hover{border-color:var(--mint)}
+.tile[aria-pressed=true]{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:750}
+.tile[aria-pressed=true] svg{color:var(--ink)}
+.chip{border:1px solid #536c76;background:transparent;border-radius:50px;padding:7px 14px;font-size:13.5px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:700}
+.seg{display:inline-flex;border:1px solid #536c76;border-radius:50px;padding:3px}
+.seg .chip{border:0;padding:6px 12px}
+/* ---------- the stage: conversation | Kate Inbox + calendar */
+.stage{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start;padding-bottom:40px}
+.col{display:grid;gap:16px}
+.card{background:linear-gradient(150deg,#112838,#0b1a28);border:1px solid var(--line);border-radius:18px;padding:18px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.head h3{margin:0;font-size:18px;letter-spacing:-.02em;line-height:1.25}
+.head .sub{color:var(--muted);font-size:12.5px;margin:3px 0 0}
+.pill{font-size:10.5px;letter-spacing:.08em;font-weight:800;border-radius:50px;padding:4px 10px;white-space:nowrap;text-transform:uppercase}
+.pill.script{background:#f7d8b22b;color:var(--warm)}
+.pill.verified{background:#b8f4dd26;color:var(--mint)}
+.pill.sim{background:#a7b7c722;color:var(--soft)}
+.pill.urgent{background:#ff9c8c2e;color:var(--alert)}
+/* player: a verified recording */
+.player{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;background:#081622;border:1px solid var(--line2);border-radius:16px;padding:12px 14px;margin-bottom:12px}
+.play{width:64px;height:64px;border-radius:50%;border:0;background:var(--mint);color:var(--ink);cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 26px #72eed444}
+.play svg{width:26px;height:26px}
+.wave{display:block;width:100%;height:48px;cursor:pointer}
+.time{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid #536c76;background:transparent;cursor:pointer;display:grid;place-items:center}
+.icon-btn svg{width:18px;height:18px}
+/* walkthrough: a script, never presented as audio */
+.walkbox{display:flex;align-items:center;gap:14px;background:#081622;border:1px dashed #536c76;border-radius:16px;padding:12px 14px;margin-bottom:12px}
+.walkbtn{flex:none;display:inline-flex;align-items:center;gap:10px;border:0;border-radius:50px;background:var(--mint);color:var(--ink);font-weight:800;padding:12px 20px;cursor:pointer}
+.walkbtn svg{width:18px;height:18px}
+.walkbox p{margin:0;font-size:12.5px;color:var(--soft);line-height:1.45}
+.walkbox strong{color:var(--warm)}
+/* emotional journey */
+.journey{margin:0 0 12px}
+.journey .track{position:relative;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--alert),var(--warm) 48%,var(--mint2))}
+.journey .dot{position:absolute;top:50%;left:0;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--text);border:4px solid var(--bg);box-shadow:0 0 0 2px #fff5,0 0 18px #fff3;transition:left .9s cubic-bezier(.3,.8,.3,1)}
+.journey .labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:.04em}
+.journey .labels b{color:var(--text)}
+.journey .now{font-size:12px;color:var(--muted);margin:0 0 6px}
+.journey .now b{color:var(--text)}
+ol.transcript{list-style:none;margin:0;padding:0 4px 0 0;display:grid;gap:8px;max-height:min(46vh,430px);overflow:auto;scroll-behavior:smooth}
+ol.transcript li{border-radius:13px;padding:9px 13px;max-width:86%;font-size:14px;line-height:1.5;transition:opacity .35s,box-shadow .35s}
+ol.transcript li .who{display:block;font-size:10px;letter-spacing:.15em;font-weight:750;margin-bottom:1px}
+ol.transcript li .who em{font-style:normal;letter-spacing:.03em;font-weight:600;color:var(--muted);margin-left:8px}
+ol.transcript li.kate{background:#123a3d;border:1px solid #b8f4dd30}
+ol.transcript li.kate .who{color:var(--mint)}
+ol.transcript li.caller{background:#1a2b3c;margin-left:auto;border:1px solid transparent}
+ol.transcript li.caller .who{color:var(--warm)}
+ol.transcript.stepping li{opacity:.3}
+ol.transcript.stepping li.seen{opacity:.72}
+ol.transcript li.now{opacity:1!important;box-shadow:0 0 0 2px var(--mint2);animation:in .45s ease}
+ol.transcript li.later{display:none}
+@keyframes in{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+/* Kate Inbox */
+.inbox{transition:box-shadow .5s,border-color .5s}
+.inbox.is-urgent{border-color:#ff9c8c66;box-shadow:0 0 0 1px #ff9c8c44,0 18px 50px #ff9c8c14}
+.inbox.is-urgent .urgent-bar{display:flex}
+.urgent-bar{display:none;align-items:center;gap:8px;margin:-4px 0 12px;padding:8px 12px;border-radius:12px;background:#ff9c8c1f;color:var(--alert);font-weight:750;font-size:13px;animation:in .5s ease}
+.urgent-bar i{width:9px;height:9px;border-radius:50%;background:var(--alert);animation:pulse-r 1.4s infinite}
+@keyframes pulse-r{0%{box-shadow:0 0 0 0 #ff9c8caa}70%{box-shadow:0 0 0 8px #ff9c8c00}100%{box-shadow:0 0 0 0 #ff9c8c00}}
+.inbox dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0;font-size:13.5px}
+.inbox dt{color:var(--muted)}
+.inbox dd{margin:0}
+.inbox .new{animation:flash 1.4s}
+@keyframes flash{0%{background:#72eed433}100%{background:transparent}}
+.waiting{color:var(--muted);font-size:13px;font-style:italic;grid-column:1/-1}
+.steps{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:7px}
+.steps li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted)}
+.steps li i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #536c76;display:grid;place-items:center;font-style:normal;font-size:11px;margin-top:1px;transition:all .4s}
+.steps li.done{color:var(--text)}
+.steps li.done i{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.steps li small{display:block;color:var(--muted);font-size:11px}
+.steps .who-tag{font-size:9.5px;letter-spacing:.08em;font-weight:800;text-transform:uppercase;border-radius:50px;padding:1px 7px;margin-left:6px;background:#b8f4dd22;color:var(--mint)}
+.steps .who-tag.sim{background:#a7b7c722;color:var(--soft)}
+/* calendar */
+.cal .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.slot{border:1px solid var(--line);border-radius:10px;padding:7px 4px;font-size:12.5px;text-align:center;font-variant-numeric:tabular-nums;background:#081622;transition:all .4s}
+.slot small{display:block;font-size:10px;color:var(--muted);min-height:13px}
+.slot.scan{background:linear-gradient(90deg,#081622,#163246,#081622);background-size:200% 100%;animation:scan 1s linear infinite}
+@keyframes scan{to{background-position:-200% 0}}
+.slot.busy{opacity:.42;text-decoration:line-through}
+.slot.free{border-color:#b8f4dd55}
+.slot.pick{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:800;transform:scale(1.04)}
+.slot.pick small{color:var(--ink)}
+.calstatus{margin:10px 0 0;font-size:13px;min-height:19px}
+.fine{color:var(--muted);font-size:11.5px;line-height:1.5;margin:10px 0 0}
+.langnote{margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#f7d8b214;border:1px solid #f7d8b233;color:var(--warm);font-size:12.5px}
+.after{display:none;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,#b8f4dd1a,#72eed40d);border:1px solid #b8f4dd40;animation:in .5s ease}
+.after.show{display:flex}
+.after p{margin:0;font-weight:650}
+.bottom{text-align:center;padding:8px 0 60px}
+.bottom h2{font-size:clamp(26px,3vw,40px);letter-spacing:-.04em;margin:0 0 6px}
+.bottom p.sub2{color:var(--mint);font-size:17px;margin:0 0 18px}
+.sticky{display:none}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:18px 0 34px}
+@media(max-width:1000px){.stage{grid-template-columns:1fr}.cal .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.portrait{width:100%;height:220px}.bar{padding:12px}}
+@media(max-width:560px){.wrap{padding:0 16px}.card{padding:14px}ol.transcript li{max-width:100%}header .cta{padding:9px 14px;font-size:14px}
+  .player{grid-template-columns:auto 1fr}.player .icon-btn{display:none}.walkbox{flex-direction:column;align-items:flex-start}
+  .sticky{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:5}.sticky .cta{width:100%;justify-content:center}footer{padding-bottom:90px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.trio li{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-hvac" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 19c-2 0-3-1.4-3-3 0-2 2-2.8 2-5 1.6 1 4 3 4 5.2 0 1.6-1.2 2.8-3 2.8z"/></symbol>
+  <symbol id="i-bakery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M5 20v-6h14v6"/><path d="M7 14v-4h10v4"/><path d="M12 10V7"/><path d="M12 7c-.8 0-1.3-.6-1.3-1.3S12 3 12 3s1.3 1.9 1.3 2.7S12.8 7 12 7z"/></symbol>
+  <symbol id="i-legal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M7 20h10"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0z"/><path d="M19 7l-3 6a3 3 0 006 0z"/></symbol>
+  <symbol id="i-dental" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5c-2.5 0-4 2-4 4.5 0 3 1.6 4.4 2.2 7.5.5 2.6 1 5 2.4 5 1.6 0 1.3-4.5 4.4-4.5s2.8 4.5 4.4 4.5c1.4 0 1.9-2.4 2.4-5 .6-3.1 2.2-4.5 2.2-7.5 0-2.5-1.5-4.5-4-4.5-2 0-3 1-5 1s-3-1-5-1z"/></symbol>
+  <symbol id="i-realestate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><circle cx="12" cy="14" r="2"/><path d="M12 16v3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 103-6.7"/><path d="M3 4v5h5"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M4 12h16M4 18h7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../">Omae<span>AI</span></a>
+    <a class="cta" id="cta-top" href="https://app.omaeai.com/#start"></a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1 id="title"></h1>
+        <p class="second" id="second"></p>
+        <ul class="trio" id="trio"></ul>
+      </div>
+      <div class="portrait"><span class="live"><i></i><span id="live-label"></span></span>
+        <img src="kate.webp" alt="" width="1024" height="1536"><p><strong>Kate.</strong><span id="portrait-line"></span></p></div>
+    </section>
+    <section class="bar" aria-label="Demo">
+      <div><h2 id="pick-industry"></h2><div class="tiles" id="industries" role="group"></div></div>
+      <div id="scenario-pick"><h2 id="pick-scenario"></h2><div class="chips" id="scenarios" role="group"></div></div>
+      <div><h2 id="pick-language"></h2><div class="chips seg" id="languages" role="group"></div></div>
+    </section>
+    <section class="stage">
+      <div class="card">
+        <div class="head"><div><h3 id="demo-title"></h3><p class="sub" id="demo-sub"></p></div><span class="pill" id="kind"></span></div>
+        <p class="langnote" id="langnote" hidden></p>
+        <div class="player" id="player" hidden>
+          <button class="play" id="play" type="button" aria-pressed="false"><svg><use href="#i-play"/></svg></button>
+          <div>
+            <canvas class="wave" id="wave" height="48" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
+            <div class="time"><span id="t-now">0:00</span><span id="t-all">0:00</span></div>
+          </div>
+          <button class="icon-btn" id="replay" type="button"><svg><use href="#i-replay"/></svg></button>
+          <audio id="audio" preload="metadata"></audio>
+        </div>
+        <div class="walkbox" id="soon" hidden>
+          <button class="walkbtn" id="walk" type="button"><svg><use href="#i-steps"/></svg><span id="walk-label"></span></button>
+          <p id="soon-text"></p>
+        </div>
+        <div class="journey" id="mood" hidden>
+          <p class="now"><span id="mood-label"></span> <b id="mood-now"></b></p>
+          <div class="track"><span class="dot" id="mood-dot"></span></div>
+          <div class="labels"><span id="j1"></span><span id="j2"></span><span id="j3"></span></div>
+        </div>
+        <ol class="transcript" id="transcript" aria-live="polite"></ol>
+        <div class="after" id="after"><p id="after-text"></p><a class="cta" id="cta-after" href="https://app.omaeai.com/#start"></a></div>
+      </div>
+      <div class="col">
+        <div class="card inbox" id="inbox-card" aria-labelledby="inbox-title" aria-live="polite">
+          <div class="head"><div><p class="eyebrow" id="inbox-kicker" style="margin:0 0 4px"></p><h3 id="inbox-title"></h3></div><span class="pill" id="inbox-pill"></span></div>
+          <div class="urgent-bar" id="urgent-bar"><i></i><span id="urgent-text"></span></div>
+          <dl id="inbox"></dl>
+          <ol class="steps" id="steps"></ol>
+          <p class="fine" id="inbox-fine"></p>
+        </div>
+        <div class="card cal" id="cal" hidden aria-live="polite">
+          <div class="head"><div><p class="eyebrow" id="cal-kicker" style="margin:0 0 4px"></p><h3 id="cal-title"></h3></div><span class="pill sim" id="cal-pill"></span></div>
+          <div class="grid" id="slots"></div>
+          <p class="calstatus" id="cal-status"></p>
+          <p class="fine" id="cal-fine"></p>
+        </div>
+      </div>
+    </section>
+    <section class="bottom">
+      <h2 id="bottom-title"></h2>
+      <p class="sub2" id="bottom-sub"></p>
+      <a class="cta" id="cta-bottom" href="https://app.omaeai.com/#start" style="font-size:17px;padding:15px 30px"></a>
+      <p class="fine" id="bottom-fine"></p>
+    </section>
+  </main>
+  <footer id="foot"></footer>
+</div>
+<div class="sticky"><a class="cta" id="cta-sticky" href="https://app.omaeai.com/#start"></a></div>
+<script>
+// Hear Kate in Action: prerecorded demonstrations (no live calls, no per-play charges). A player appears ONLY for a
+// demo whose recording is approved (status "verified" in demos.json); its captions follow the recording's own
+// timestamps (turn "t"). Every other demo is a SCRIPT, walked through as text — never presented as audio.
+// Kate records requests on the call; the calendar and team steps (confirmed, dispatched) are SIMULATED and say so.
+// Spanish and French demos say plainly that those call languages are still in verification.
+(() => {
+  'use strict';
+  const LANGS = { en: 'English', 'es-419': 'Español', 'fr-ca': 'Français (CA)' };
+  const UI = {
+    en: { eyebrow: 'HEAR KATE IN ACTION', title: 'More than answering calls.', second: 'Because behind every call is a person.',
+          trio: ['Kate listens.', 'Kate understands.', 'Kate takes action.'], live: 'On a call',
+          industry: 'BUSINESS', scenario: 'CALL', language: 'LANGUAGE', portrait: 'Your AI receptionist.', cta: 'Hire Kate',
+          industries: { hvac: 'Heating & cooling', bakery: 'Bakery', legal: 'Legal', dental: 'Dental', realestate: 'Real estate' },
+          scenarios: { 'hvac-urgent': 'No heat, young kids', hvac: 'Routine service', 'bakery-wedding': 'Wedding cake emergency', bakery: 'Birthday cake', 'legal-deadline': 'Lawsuit deadline' },
+          sub: 'Sample call · fictional business and caller', kate: 'KATE', caller: 'CALLER',
+          kindScript: 'Script preview', kindVerified: 'Recorded call',
+          soon: '<strong>Script preview — not a recording.</strong> The audio is added once it is recorded with Kate’s real voice and approved.',
+          walk: 'Walk through the call', walkAgain: 'Walk through again', play: 'Play the conversation', pause: 'Pause', replay: 'Play from the start', seek: 'Playback position',
+          moodLabel: 'Caller is', journey: ['Anxiety', 'Reassurance', 'Relief'],
+          moods: { panicked: 'panicked', distressed: 'distressed', anxious: 'anxious', worried: 'worried', calmer: 'calmer', hopeful: 'hopeful', relieved: 'relieved' },
+          inboxKicker: 'KATE INBOX', inboxTitle: 'What your team sees', live_: 'Live', done_: 'Ready for your team', waiting: 'Fills in as the call goes on…',
+          caller_: 'Caller', reason: 'Reason', urgency: 'Urgency', safety: 'Safety', summary: 'Summary', request: 'Request', appt: 'Appointment request', preferred: 'Preferred time',
+          urgentBar: 'Urgent call — flagged for your team', urgent: 'Urgent',
+          stepKate: 'Request recorded', stepKateSub: 'by Kate, during the call', stepCal: 'Calendar checked', stepConf: 'Appointment confirmed', stepDisp: 'Technician dispatched',
+          byKate: 'Kate', byTeam: 'Team · simulated',
+          inboxFine: 'Fictional example. Kate records the request and its urgency during the call; your team confirms the appointment. Only the caller’s last four digits are stored.',
+          calKicker: 'KATE INBOX · CALENDAR', calTitle: 'Your team books the visit', simulated: 'Simulated', checking: 'Checking availability…', found: 'Open times found',
+          confirmedBy: 'Confirmed by your team (simulated)', calFine: 'Simulated calendar, fictional data. Today Kate records requests; your team confirms them from Kate Inbox. Booking during the call is in development.',
+          langnote: 'Spanish and French calls are in final verification. This is a script preview of how Kate will sound; English is available today.',
+          after: 'Want Kate on your line?', bottom: 'Ready to hire Kate?', bottomSub: 'Kate listens. Kate understands. Kate takes action.', bottomFine: 'Available for businesses in the United States and Canada.',
+          foot: '© OmaeAI. Demonstrations use fictional businesses, callers and calendars.' },
+    es: { eyebrow: 'ESCUCHA A KATE EN ACCIÓN', title: 'Más que contestar llamadas.', second: 'Porque detrás de cada llamada hay una persona.',
+          trio: ['Kate escucha.', 'Kate entiende.', 'Kate actúa.'], live: 'En llamada',
+          industry: 'NEGOCIO', scenario: 'LLAMADA', language: 'IDIOMA', portrait: 'Tu recepcionista con IA.', cta: 'Contrata a Kate',
+          industries: { hvac: 'Climatización', bakery: 'Pastelería', legal: 'Legal', dental: 'Dental', realestate: 'Bienes raíces' },
+          scenarios: { 'hvac-urgent': 'Sin calefacción, niños pequeños', hvac: 'Servicio de rutina', 'bakery-wedding': 'Emergencia de pastel de bodas', bakery: 'Pastel de cumpleaños', 'legal-deadline': 'Plazo de una demanda' },
+          sub: 'Llamada de ejemplo · negocio y cliente ficticios', kate: 'KATE', caller: 'CLIENTE',
+          kindScript: 'Vista previa del guion', kindVerified: 'Llamada grabada',
+          soon: '<strong>Vista previa del guion, no es una grabación.</strong> El audio se agrega cuando esté grabado con la voz real de Kate y aprobado.',
+          walk: 'Recorrer la llamada', walkAgain: 'Recorrer de nuevo', play: 'Reproducir la conversación', pause: 'Pausa', replay: 'Reproducir desde el inicio', seek: 'Posición de reproducción',
+          moodLabel: 'El cliente está', journey: ['Ansiedad', 'Tranquilidad', 'Alivio'],
+          moods: { panicked: 'en pánico', distressed: 'angustiada', anxious: 'ansioso', worried: 'preocupado', calmer: 'más tranquilo', hopeful: 'esperanzado', relieved: 'aliviado' },
+          inboxKicker: 'KATE INBOX', inboxTitle: 'Lo que ve tu equipo', live_: 'En vivo', done_: 'Listo para tu equipo', waiting: 'Se completa durante la llamada…',
+          caller_: 'Cliente', reason: 'Motivo', urgency: 'Urgencia', safety: 'Seguridad', summary: 'Resumen', request: 'Solicitud', appt: 'Solicitud de cita', preferred: 'Horario preferido',
+          urgentBar: 'Llamada urgente: marcada para tu equipo', urgent: 'Urgente',
+          stepKate: 'Solicitud registrada', stepKateSub: 'por Kate, durante la llamada', stepCal: 'Calendario revisado', stepConf: 'Cita confirmada', stepDisp: 'Técnico enviado',
+          byKate: 'Kate', byTeam: 'Equipo · simulado',
+          inboxFine: 'Ejemplo ficticio. Kate registra la solicitud y su urgencia durante la llamada; tu equipo confirma la cita. Solo se guardan los últimos cuatro dígitos del cliente.',
+          calKicker: 'KATE INBOX · CALENDARIO', calTitle: 'Tu equipo agenda la visita', simulated: 'Simulado', checking: 'Revisando disponibilidad…', found: 'Horarios libres encontrados',
+          confirmedBy: 'Confirmada por tu equipo (simulado)', calFine: 'Calendario simulado, datos ficticios. Hoy Kate registra solicitudes y tu equipo las confirma desde Kate Inbox. Agendar durante la llamada está en desarrollo.',
+          langnote: 'Las llamadas en español y francés están en verificación final. Esta es una vista previa del guion; el inglés ya está disponible.',
+          after: '¿Quieres a Kate en tu línea?', bottom: '¿Listo para contratar a Kate?', bottomSub: 'Kate escucha. Kate entiende. Kate actúa.', bottomFine: 'Disponible para negocios en Estados Unidos y Canadá.',
+          foot: '© OmaeAI. Las demostraciones usan negocios, clientes y calendarios ficticios.' },
+    fr: { eyebrow: 'ÉCOUTEZ KATE EN ACTION', title: 'Bien plus que répondre aux appels.', second: 'Parce que derrière chaque appel, il y a une personne.',
+          trio: ['Kate écoute.', 'Kate comprend.', 'Kate agit.'], live: 'En appel',
+          industry: 'ENTREPRISE', scenario: 'APPEL', language: 'LANGUE', portrait: 'Votre réceptionniste IA.', cta: 'Engagez Kate',
+          industries: { hvac: 'Chauffage', bakery: 'Pâtisserie', legal: 'Juridique', dental: 'Dentaire', realestate: 'Immobilier' },
+          scenarios: { 'hvac-urgent': 'Plus de chauffage, jeunes enfants', hvac: 'Entretien courant', 'bakery-wedding': 'Urgence gâteau de mariage', bakery: 'Gâteau d’anniversaire', 'legal-deadline': 'Délai de poursuite' },
+          sub: 'Appel type · entreprise et appelant fictifs', kate: 'KATE', caller: 'APPELANT',
+          kindScript: 'Aperçu du script', kindVerified: 'Appel enregistré',
+          soon: '<strong>Aperçu du script, pas un enregistrement.</strong> L’audio sera ajouté une fois enregistré avec la vraie voix de Kate et approuvé.',
+          walk: 'Parcourir l’appel', walkAgain: 'Parcourir de nouveau', play: 'Écouter la conversation', pause: 'Pause', replay: 'Reprendre au début', seek: 'Position de lecture',
+          moodLabel: 'L’appelant est', journey: ['Anxiété', 'Réconfort', 'Soulagement'],
+          moods: { panicked: 'paniqué', distressed: 'bouleversée', anxious: 'anxieux', worried: 'inquiet', calmer: 'plus calme', hopeful: 'rassuré', relieved: 'soulagé' },
+          inboxKicker: 'KATE INBOX', inboxTitle: 'Ce que voit votre équipe', live_: 'En direct', done_: 'Prêt pour votre équipe', waiting: 'Se remplit pendant l’appel…',
+          caller_: 'Appelant', reason: 'Motif', urgency: 'Urgence', safety: 'Sécurité', summary: 'Résumé', request: 'Demande', appt: 'Demande de rendez-vous', preferred: 'Moment souhaité',
+          urgentBar: 'Appel urgent : signalé à votre équipe', urgent: 'Urgent',
+          stepKate: 'Demande notée', stepKateSub: 'par Kate, pendant l’appel', stepCal: 'Calendrier vérifié', stepConf: 'Rendez-vous confirmé', stepDisp: 'Technicien envoyé',
+          byKate: 'Kate', byTeam: 'Équipe · simulé',
+          inboxFine: 'Exemple fictif. Kate note la demande et son urgence pendant l’appel; votre équipe confirme le rendez-vous. Seuls les quatre derniers chiffres de l’appelant sont conservés.',
+          calKicker: 'KATE INBOX · CALENDRIER', calTitle: 'Votre équipe planifie la visite', simulated: 'Simulé', checking: 'Vérification des disponibilités…', found: 'Plages libres trouvées',
+          confirmedBy: 'Confirmé par votre équipe (simulé)', calFine: 'Calendrier simulé, données fictives. Aujourd’hui, Kate note les demandes; votre équipe les confirme dans Kate Inbox. La réservation pendant l’appel est en développement.',
+          langnote: 'Les appels en espagnol et en français sont en vérification finale. Voici un aperçu du script; l’anglais est offert dès aujourd’hui.',
+          after: 'Vous voulez Kate sur votre ligne?', bottom: 'Prêt à engager Kate?', bottomSub: 'Kate écoute. Kate comprend. Kate agit.', bottomFine: 'Offert aux entreprises des États-Unis et du Canada.',
+          foot: '© OmaeAI. Les démonstrations utilisent des entreprises, des appelants et des calendriers fictifs.' },
+  };
+  const MOOD = { panicked: 0.04, distressed: 0.08, anxious: 0.13, worried: 0.3, calmer: 0.52, hopeful: 0.72, relieved: 0.96 };
+  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = id => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const icon = (name) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); const u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    u.setAttribute('href', '#i-' + name); s.setAttribute('aria-hidden', 'true'); s.append(u); return s; };
+  const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
+  const q = new URLSearchParams(location.search);
+  let data, industry = q.get('industry') || 'hvac', scenario = q.get('call') || '', lang = (q.get('lang') || 'en').toLowerCase();
+  let demo, turns = [], shown = new Set(), timers = [], peaks = null, pos = -1;
+  const ui = () => UI[lang.slice(0, 2)] || UI.en;
+  const later = (fn, ms) => timers.push(setTimeout(fn, REDUCED ? 0 : ms));
+  const stopTimers = () => { timers.forEach(clearTimeout); timers = []; };
+  const norm = t => Array.isArray(t) ? { who: t[0], text: t[1] } : t;           // the 12 earlier demos use [who, text]
+  const live = () => turns.some(t => t.fx);                                      // demos that reveal Kate Inbox as they go
+
+  function buttons(box, items, current, pick, cls, withIcon) {
+    box.replaceChildren(...items.map(([v, label]) => {
+      const b = el('button', cls); b.type = 'button'; if (withIcon) b.append(icon(v)); b.append(document.createTextNode(label));
+      b.setAttribute('aria-pressed', String(v === current)); b.addEventListener('click', () => pick(v)); return b;
+    }));
+  }
+  function staticText() {
+    const u = ui();
+    document.documentElement.lang = lang === 'fr-ca' ? 'fr-CA' : lang === 'es-419' ? 'es-419' : 'en';
+    $('eyebrow').textContent = u.eyebrow; $('title').textContent = u.title; $('second').textContent = u.second;
+    $('trio').replaceChildren(...u.trio.map((s, i) => { const li = el('li'); li.append(el('b', null, String(i + 1)), document.createTextNode(s)); return li; }));
+    $('pick-industry').textContent = u.industry; $('pick-scenario').textContent = u.scenario; $('pick-language').textContent = u.language;
+    $('portrait-line').textContent = u.portrait; $('live-label').textContent = u.live;
+    ['cta-top', 'cta-bottom', 'cta-sticky', 'cta-after'].forEach(id => { $(id).replaceChildren(document.createTextNode(u.cta + ' '), icon('arrow')); });
+    $('industries').setAttribute('aria-label', u.industry); $('scenarios').setAttribute('aria-label', u.scenario); $('languages').setAttribute('aria-label', u.language);
+    $('inbox-kicker').textContent = u.inboxKicker; $('inbox-title').textContent = u.inboxTitle; $('inbox-fine').textContent = u.inboxFine;
+    $('urgent-text').textContent = u.urgentBar; $('cal-kicker').textContent = u.calKicker; $('cal-title').textContent = u.calTitle; $('cal-pill').textContent = u.simulated;
+    $('cal-fine').textContent = u.calFine; $('bottom-title').textContent = u.bottom; $('bottom-sub').textContent = u.bottomSub;
+    $('bottom-fine').textContent = u.bottomFine; $('foot').textContent = u.foot; $('mood-label').textContent = u.moodLabel;
+    [$('j1'), $('j2'), $('j3')].forEach((e, i) => { e.textContent = u.journey[i]; }); $('after-text').textContent = u.after;
+    $('replay').setAttribute('aria-label', u.replay); $('replay').title = u.replay;
+  }
+
+  // ---------- Kate Inbox: rows appear as the call reveals them (fx); the earlier demos show everything at once
+  function paintInbox(all, finished) {
+    const u = ui(), i = demo.inbox, out = [], before = $('inbox').querySelectorAll('dt').length;
+    const row = (key, k, v) => { if (!v || !(all || shown.has(key))) return; const dd = el('dd', null, v);
+      if (key === 'urgency') dd.prepend(el('span', 'pill urgent', u.urgent), ' ');
+      out.push([el('dt', null, k), dd]); };
+    row('caller', u.caller_, i.caller + ' · ••• ' + i.last4);
+    row('reason', u.reason, i.reason); row('urgency', u.urgency, i.urgency); row('safety', u.safety, i.safety);
+    row('summary', u.summary, i.summary_from_call || i.summary); row('request', u.request, i.request);   // Kate's own summary of a recorded call
+    if (i.appointment) { row('request', u.appt, i.appointment.service); row('request', u.preferred, i.appointment.preferred); }
+    $('inbox-card').classList.toggle('is-urgent', !!i.urgency && (all || shown.has('urgency')));
+    const pill = $('inbox-pill'); pill.className = 'pill ' + (finished || !live() ? 'verified' : 'script'); pill.textContent = finished || !live() ? u.done_ : u.live_;
+    if (!out.length) { $('inbox').replaceChildren(el('dd', 'waiting', u.waiting)); return; }
+    $('inbox').replaceChildren(...out.flat());
+    if (!all && out.length > before) out.slice(before).flat().forEach(e => e.classList.add('new'));
+  }
+  function steps(stage) {             // a step n is done when n < stage: 1 request recorded, 2 calendar, 3 confirmed, 4 dispatched
+    const u = ui(), t = demo.inbox.team, list = [[u.stepKate, u.stepKateSub, u.byKate, false]];
+    if (demo.calendar) list.push([u.stepCal, '', u.byTeam, true]);
+    if (t && t.confirmed) list.push([u.stepConf, t.confirmed, u.byTeam, true]);
+    if (t && t.dispatched) list.push([u.stepDisp, t.dispatched, u.byTeam, true]);
+    $('steps').replaceChildren(...list.map(([a, b, who, sim], n) => {
+      const li = el('li', n < stage ? 'done' : ''), s = el('span', null, a);
+      s.append(el('span', 'who-tag' + (sim ? ' sim' : ''), who)); if (b) s.append(el('small', null, b));
+      li.append(el('i', null, n < stage ? '✓' : String(n + 1)), s); return li;
+    }));
+  }
+  function paintCal(phase) {          // 0 empty grid, 1 scanning, 2 open/busy, 3 picked + confirmed by the team
+    const u = ui(), c = demo.calendar; $('cal').hidden = !c; if (!c) return;
+    $('slots').replaceChildren(...c.slots.map(([time, st], n) => {
+      const picked = phase === 3 && n === c.pick;
+      const s = el('div', 'slot' + (phase === 1 ? ' scan' : phase >= 2 ? ' ' + st : '') + (picked ? ' pick' : ''));
+      s.append(el('small', null, picked ? '✓' : ''), document.createTextNode(time)); return s;
+    }));
+    $('cal-status').textContent = phase === 1 ? u.checking : phase === 2 ? u.found : phase === 3 ? u.confirmedBy : '';
+  }
+  function afterCall() {              // the SIMULATED team-side flow once the call has ended
+    shown = new Set(['caller', 'reason', 'urgency', 'safety', 'summary', 'request']); paintInbox(true, true); steps(1);
+    $('after').classList.add('show');
+    if (!demo.calendar) return;
+    const t = demo.inbox.team || {};
+    later(() => paintCal(1), 500); later(() => { paintCal(2); steps(2); }, 1700); later(() => { paintCal(3); steps(3); }, 2900);
+    if (t.dispatched) later(() => steps(4), 4100);
+  }
+
+  // ---------- transcript, current caption, the caller's emotional journey
+  function paintTranscript() {
+    const u = ui();
+    $('transcript').replaceChildren(...turns.map(t => {
+      const li = el('li', t.who), w = el('span', 'who', t.who === 'kate' ? u.kate : u.caller);
+      if (t.mood) w.append(el('em', null, u.moods[t.mood] || t.mood)); li.append(w, document.createTextNode(t.text)); return li;
+    }));
+  }
+  function moodAt(n) {
+    $('mood').hidden = !turns.some(t => t.mood);
+    const m = turns.slice(0, n + 1).reverse().find(t => t.mood) || turns.find(t => t.mood); if (!m) return;
+    $('mood-dot').style.left = (MOOD[m.mood] ?? .5) * 100 + '%'; $('mood-now').textContent = ui().moods[m.mood] || m.mood;
+  }
+  function goTo(n, hideLater) {        // caption n is "now"; Kate Inbox shows what has been said so far
+    pos = n; const list = $('transcript');
+    [...list.children].forEach((li, k) => { li.classList.toggle('now', k === n); li.classList.toggle('seen', k < n); li.classList.toggle('later', !!hideLater && k > n); });
+    turns.slice(0, n + 1).forEach(t => (t.fx || []).forEach(f => shown.add(f)));
+    if (live()) paintInbox(false, false); moodAt(n);
+    const cur = list.children[n]; if (cur) list.scrollTop = Math.max(0, cur.offsetTop - list.offsetTop - list.clientHeight / 2 + cur.offsetHeight / 2);
+  }
+  function resetCall() {
+    stopTimers(); shown = new Set(); pos = -1; document.body.classList.remove('calling'); $('after').classList.remove('show');
+    $('transcript').classList.remove('stepping'); paintTranscript();
+    if (live()) { paintInbox(false, false); steps(0); paintCal(0); } else { paintInbox(true, true); steps(1); $('cal').hidden = true; }
+    moodAt(-1);
+  }
+
+  // ---------- script walkthrough (text only — no audio is implied)
+  function walk() {
+    resetCall(); document.body.classList.add('calling'); $('transcript').classList.add('stepping'); $('walk-label').textContent = ui().walkAgain;
+    let at = 0;
+    turns.forEach((t, n) => { later(() => goTo(n, true), at); at += Math.min(6500, 1100 + t.text.length * 38); });
+    later(() => { document.body.classList.remove('calling'); $('transcript').classList.remove('stepping');
+                  [...$('transcript').children].forEach(li => li.classList.remove('now', 'later')); afterCall(); }, at);
+  }
+
+  // ---------- an approved recording: waveform, replay, and captions from the recording's own timestamps
+  const a = $('audio'), cv = $('wave');
+  function drawWave() {
+    if ($('player').hidden) return;
+    const w = cv.clientWidth || 300, h = 48, dpr = devicePixelRatio || 1; cv.width = w * dpr; cv.height = h * dpr;
+    const g = cv.getContext('2d'); g.scale(dpr, dpr); g.clearRect(0, 0, w, h);
+    const bars = Math.floor(w / 4), done = a.duration ? a.currentTime / a.duration : 0, mint = getComputedStyle(document.documentElement).getPropertyValue('--mint2');
+    for (let b = 0; b < bars; b++) {
+      const p = peaks ? peaks[Math.floor(b / bars * peaks.length)] : 0.08, bh = Math.max(2, p * (h - 6));
+      g.fillStyle = b / bars <= done ? mint : '#536c76'; g.fillRect(b * 4, (h - bh) / 2, 2, bh);
+    }
+  }
+  async function loadPeaks(url) {
+    peaks = null; drawWave();
+    try {
+      const buf = await (await fetch(url)).arrayBuffer(), ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const pcm = (await ctx.decodeAudioData(buf)).getChannelData(0), n = 400, step = Math.max(1, Math.floor(pcm.length / n)), out = [];
+      for (let i = 0; i < n; i++) { let m = 0; for (let j = i * step; j < (i + 1) * step; j += 16) m = Math.max(m, Math.abs(pcm[j] || 0)); out.push(m); }
+      const top = Math.max(...out) || 1; peaks = out.map(v => v / top); ctx.close(); drawWave();
+    } catch (_) { /* the waveform is decoration; playback still works */ }
+  }
+  function captionAt(sec) {
+    let n = 0;
+    if (turns.every(t => typeof t.t === 'number')) turns.forEach((t, k) => { if (t.t <= sec) n = k; });
+    else { const tot = turns.reduce((s, t) => s + t.text.length, 0); let acc = 0;      // only until the "t" values are added
+           for (let k = 0; k < turns.length; k++) { n = k; acc += turns[k].text.length; if (acc / tot * (a.duration || 1) > sec) break; } }
+    if (n !== pos) goTo(n, false);
+  }
+  const setPlay = playing => { $('play').replaceChildren(icon(playing ? 'pause' : 'play')); $('play').setAttribute('aria-pressed', String(playing)); $('play').setAttribute('aria-label', playing ? ui().pause : ui().play); };
+  $('play').addEventListener('click', () => { a.paused ? a.play().catch(() => {}) : a.pause(); });
+  $('replay').addEventListener('click', () => { a.currentTime = 0; resetCall(); a.play().catch(() => {}); });
+  a.addEventListener('play', () => { if (a.currentTime < .5) resetCall(); document.body.classList.add('calling'); $('transcript').classList.add('stepping'); setPlay(true); });
+  a.addEventListener('pause', () => { document.body.classList.remove('calling'); setPlay(false); });
+  a.addEventListener('ended', () => { $('transcript').classList.remove('stepping'); [...$('transcript').children].forEach(li => li.classList.remove('now')); afterCall(); });
+  a.addEventListener('loadedmetadata', () => { $('t-all').textContent = fmt(a.duration); drawWave(); });
+  a.addEventListener('timeupdate', () => { $('t-now').textContent = fmt(a.currentTime); cv.setAttribute('aria-valuenow', String(Math.round(a.currentTime / (a.duration || 1) * 100)));
+    cv.setAttribute('aria-valuetext', fmt(a.currentTime) + ' / ' + fmt(a.duration)); drawWave(); if (!a.paused) captionAt(a.currentTime); });
+  const seekTo = f => { if (a.duration) { a.currentTime = Math.max(0, Math.min(1, f)) * a.duration; drawWave(); captionAt(a.currentTime); } };
+  cv.addEventListener('click', e => { const r = cv.getBoundingClientRect(); seekTo((e.clientX - r.left) / r.width); });
+  cv.addEventListener('keydown', e => { if (!a.duration) return; if (e.key === 'ArrowRight') seekTo((a.currentTime + 5) / a.duration); else if (e.key === 'ArrowLeft') seekTo((a.currentTime - 5) / a.duration); else return; e.preventDefault(); });
+  addEventListener('resize', drawWave);
+  $('walk').addEventListener('click', walk);
+
+  function render() {
+    const u = ui(), scen = data.scenarios[industry] || [industry];
+    if (!scen.includes(scenario)) scenario = scen[0];
+    staticText();
+    buttons($('industries'), data.industries.map(i => [i, u.industries[i]]), industry, v => { industry = v; scenario = ''; update(); }, 'tile', true);
+    $('scenario-pick').hidden = scen.length < 2;
+    buttons($('scenarios'), scen.map(s => [s, u.scenarios[s] || s]), scenario, v => { scenario = v; update(); }, 'chip');
+    buttons($('languages'), data.languages.map(l => [l, LANGS[l]]), lang, v => { lang = v; update(); }, 'chip');
+    demo = data.demos[scenario + '-' + lang] || data.demos[scenario + '-en'] || data.demos['hvac-urgent-en'];
+    turns = demo.turns.map(norm);
+    $('demo-title').textContent = demo.business.replace(' (fictional)', '') + ' — ' + demo.title;
+    $('demo-sub').textContent = u.sub;
+    // the player only for an approved recording — or, in the owner's LOCAL review (?review=1), a recorded call awaiting approval
+    const pending = demo.status === 'review' && q.get('review') === '1' && !!demo.audio;
+    const ok = (demo.status === 'verified' && !!demo.audio) || pending;
+    $('kind').className = 'pill ' + (ok && !pending ? 'verified' : 'script');
+    $('kind').textContent = pending ? u.kindVerified + ' · pending approval' : ok ? u.kindVerified : u.kindScript;
+    $('langnote').hidden = demo.lang === 'en'; $('langnote').textContent = u.langnote;   // es/fr call languages: in verification
+    a.pause(); $('player').hidden = !ok; $('soon').hidden = !!ok; $('soon-text').innerHTML = u.soon; $('walk-label').textContent = u.walk;
+    if (ok) { a.src = 'audio/' + demo.audio; $('t-all').textContent = fmt(demo.duration); loadPeaks(a.src); } else { a.removeAttribute('src'); peaks = null; }
+    cv.setAttribute('aria-label', u.seek); setPlay(false);
+    resetCall();
+  }
+  function update() { history.replaceState(null, '', '?' + new URLSearchParams({ industry, call: scenario, lang })); render(); }
+  fetch('demos.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    data = d; if (!data.industries.includes(industry)) industry = data.industries[0]; if (!data.languages.includes(lang)) lang = 'en'; render();
+  });
+})();
+</script>
+</body>
+</html>
