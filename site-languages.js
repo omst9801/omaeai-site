@@ -30,6 +30,7 @@ function init(){
 let pending=false;
 function apply(){
  document.documentElement.lang=lang==="es"?"es-419":lang==="fr"?"fr-CA":lang;
+ document.querySelectorAll('a[href^="./hear-kate/"]').forEach(a=>a.setAttribute('href',lang==='en'?'./hear-kate/':'./hear-kate/?lang='+lang));
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  while(walker.nextNode()){
    const node=walker.currentNode;

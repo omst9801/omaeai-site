@@ -503,7 +503,12 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
   function toDemo() { if (window.matchMedia('(max-width: 720px)').matches) $('demo-title').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   function update() { history.replaceState(null, '', '?' + new URLSearchParams({ industry, call: scenario, lang })); render(); }
   fetch('demos.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
-    data = d; if (!data.industries.includes(industry)) industry = data.industries[0]; if (!data.languages.includes(lang)) lang = 'en'; render();
+    data = d; if (!data.industries.includes(industry)) industry = data.industries[0];
+    // (2026-12-10) the WEBSITE's language opens this page in that language: ?lang=es|fr from the home page, or the visitor's
+    // saved choice (site-languages.js, same key). Reuses the page's own ES/FR texts and demos; no other behaviour changes.
+    const SITE = { es: 'es-419', fr: 'fr-ca' }; let saved = ''; try { saved = localStorage.getItem('omaeaiLanguage') || ''; } catch (_) {}
+    if (!q.get('lang') && SITE[saved]) lang = SITE[saved]; if (SITE[lang]) lang = SITE[lang];
+    if (!data.languages.includes(lang)) lang = 'en'; render();
   });
 })();
 </script>
