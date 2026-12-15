@@ -213,7 +213,7 @@
 <div class="portrait-caption"><div><p class="portrait-kicker">YOUR FRONT DESK, REIMAGINED</p><h2>Kate.</h2><p>Warm voice. Professional presence. A better hello.</p></div><span aria-hidden="true" class="portrait-mark">K</span></div>
 </div>
 <p class="portrait-disclosure">Kate is an AI-powered virtual receptionist. Portrait is an illustrative representation.</p>
-</div></section><section class="sample-section section-wrap" id="kate-sample"><div class="sample-copy"><p class="section-eyebrow">MEET HER VOICE, SOON</p><h2>No buttons to press.<br/><span>Just talk to Kate.</span></h2><p>Whether someone needs information after hours or wants a callback, Kate is designed to keep the conversation easy and courteous.</p><div class="sample-note"><span aria-hidden="true" class="mini-orb"></span><div><strong>Live telephone demo in development</strong><p>For now, explore three examples of what a conversation with Kate could feel like.</p><p><a class="hear-real" href="./hear-kate/" style="display:inline-flex;align-items:center;gap:8px;background:#b8f4dd;color:#06202a;font-weight:800;text-decoration:none;border-radius:50px;padding:11px 20px;margin-top:6px">Hear real recorded calls →</a></p></div></div></div><div class="hero-demo" id="hear-kate">
+</div></section><section class="sample-section section-wrap" id="kate-sample"><div class="sample-copy"><p class="section-eyebrow">MEET HER VOICE, SOON</p><h2>No buttons to press.<br/><span>Just talk to Kate.</span></h2><p>Whether someone needs information after hours or wants a callback, Kate is designed to keep the conversation easy and courteous.</p><div class="sample-note"><span aria-hidden="true" class="mini-orb"></span><div><strong>Live telephone demo in development</strong><p>For now, explore three examples of what a conversation with Kate could feel like.</p><p><a class="hear-real" href="./hear-kate/" style="display:inline-flex;align-items:center;gap:8px;background:#b8f4dd;color:#06202a;font-weight:800;text-decoration:none;border-radius:50px;padding:11px 20px;margin-top:6px">Hear sample calls →</a></p></div></div></div><div class="hero-demo" id="hear-kate">
 <div aria-hidden="true" class="demo-glow"></div>
 <div class="demo-frame">
 <div class="demo-topline"><span class="demo-label"><span aria-hidden="true" class="mini-orb"></span> KATE • SAMPLE CALL</span><span class="preview-tag">ILLUSTRATIVE PREVIEW</span></div>
@@ -353,7 +353,7 @@
 <span aria-hidden="true" class="onboard-option-icon">＋</span><span class="onboard-option-content"><strong>Get a new business number</strong><small>Starting fresh? Choose a local or toll-free number for Kate.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 <button aria-controls="existing-number-panel" aria-pressed="false" class="onboard-option" data-onboard="existing" id="option-existing" type="button">
-<span aria-hidden="true" class="onboard-option-icon">↪</span><span class="onboard-option-content"><strong>Use my existing number</strong><small>Keep the number your customers already know and call.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
+<span aria-hidden="true" class="onboard-option-icon">↪</span><span class="onboard-option-content"><strong>Use my existing number</strong><small>In development: forwarding or porting the number your customers already call.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 </div>
 <div aria-labelledby="option-new" class="onboard-flow" hidden="" id="new-number-panel" role="region">
@@ -365,7 +365,7 @@
 </form>
 </div>
 <div aria-labelledby="option-existing" class="onboard-flow" hidden="" id="existing-number-panel" role="region">
-<div class="onboard-flow-head"><div><span class="flow-kicker">EXISTING NUMBER SETUP</span><h3>Keep the number people already call.</h3><p>We'll guide you through an authorized connection with your phone provider.</p></div><span class="onboard-step-tag">STEP 02 / CONNECTION</span></div>
+<div class="onboard-flow-head"><div><span class="flow-kicker">EXISTING NUMBER SETUP</span><h3>Using your existing number is in development.</h3><p>This preview shows the steps we expect it to need with your phone provider.</p></div><span class="onboard-step-tag">STEP 02 / CONNECTION</span></div>
 <form class="onboard-form" id="existing-number-form">
 <div class="onboard-fields"><div class="field-row"><label for="company-phone">Business phone number</label><input aria-describedby="existing-number-hint" autocomplete="off" id="company-phone" inputmode="tel" placeholder="(612) 555-0100" type="tel"/><small class="field-hint" id="existing-number-hint">Enter a sample number for this preview. No verification or routing changes will occur.</small></div>
 <div class="field-row"><label for="phone-provider">Current phone provider</label><select id="phone-provider" required=""><option value="">Select your provider</option><option>Vonage</option><option>RingCentral</option><option>Nextiva</option><option>Google Voice</option><option>Microsoft Teams Phone</option><option>Other / not sure</option><option>Other international provider</option></select><small class="field-hint">The available setup methods vary by provider.</small></div></div>
@@ -487,7 +487,7 @@
       'Configure Kate and choose whether calls go to Kate always, after hours, or when unanswered (where supported).',
       'Make a test call, confirm the fallback path, and explicitly approve activation.'
     ];
-    showResult(method==='port'?'Transfer your existing number to Kate':'Keep your existing number',`Your example business number ending in ${ending} uses ${provider}. You selected ${conn}.`,process);
+    showResult(method==='port'?'Transfer your existing number to Kate (in development)':'Your existing number (in development)',`Your example business number ending in ${ending} uses ${provider}. You selected ${conn}.`,process);
   });
 })();
 </script>
@@ -582,7 +582,7 @@ existingForm.addEventListener('submit',event=>{
  const methodLabel=method==='port'?L('number porting','portabilidad del número','portage du numéro'):method==='forward'?L('call forwarding','desvío de llamadas','transfert d’appels'):L('SIP / phone-system integration','integración SIP o central telefónica','intégration SIP ou système téléphonique');
  const provider=providerChoice.value;
  display(
- L('Keep your current number — preview','Conserva tu número actual: vista previa','Conservez votre numéro actuel : aperçu'),
+ L('Your existing number (in development) — preview','Tu número actual (en desarrollo): vista previa','Votre numéro actuel (en développement) : aperçu'),
  L('Example number ending in ','Número de ejemplo que termina en ','Exemple de numéro se terminant par ')+cleaned.slice(-4)+'. '+L('Country: ','País: ','Pays : ')+countryName()+'. '+L('Provider: ','Proveedor: ','Opérateur : ')+provider+'. '+L('Method: ','Método: ','Méthode : ')+methodLabel+'.',
  method==='port'?[
  L('Verify number ownership, country-specific porting eligibility, and receiving-provider support.','Verifica la titularidad, la elegibilidad de portabilidad en el país y la compatibilidad del receptor.','Vérifiez la propriété, l’admissibilité locale au portage et la compatibilité de l’opérateur destinataire.'),
@@ -592,7 +592,7 @@ existingForm.addEventListener('submit',event=>{
  ]:[
  L('Verify that you control the existing number and that your provider supports the selected method.','Verifica la titularidad del número y que tu proveedor admite el método elegido.','Vérifiez que vous contrôlez le numéro et que votre opérateur prend en charge la méthode choisie.'),
  method==='forward'?L('Confirm domestic or international forwarding availability and potential carrier charges.','Comprueba si el desvío local o internacional está disponible y sus posibles cargos.','Vérifiez si le transfert local ou international est disponible et ses éventuels coûts.'):L('Check SIP/PBX compatibility, technical routing, and administrator approvals.','Comprueba compatibilidad SIP/PBX, enrutamiento y permisos del administrador.','Vérifiez la compatibilité SIP/PBX, le routage technique et les autorisations administratives.'),
- L('Set Kate’s business knowledge, language settings, human fallback, and privacy permissions.','Configura los conocimientos, idiomas, transferencia a personas y permisos de privacidad de Kate.','Configurez les connaissances de Kate, ses langues, ses transferts vers un humain et ses autorisations de confidentialité.'),
+ L('Set Kate’s business knowledge, language settings, message and callback handling, and privacy permissions.','Configura los conocimientos, idiomas, manejo de mensajes y devoluciones de llamada, y permisos de privacidad de Kate.','Configurez les connaissances de Kate, ses langues, la gestion des messages et des rappels, et ses autorisations de confidentialité.'),
  L('Test the incoming route and explicitly approve service activation.','Prueba la ruta de entrada y autoriza expresamente la activación.','Testez l’acheminement des appels entrants et approuvez explicitement l’activation.')
  ]);
 },true);
