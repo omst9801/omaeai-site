@@ -29,7 +29,7 @@ function init(){
 }
 let pending=false;
 function apply(){
- document.documentElement.lang=lang;
+ document.documentElement.lang=lang==="es"?"es-419":lang==="fr"?"fr-CA":lang;
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
  while(walker.nextNode()){
    const node=walker.currentNode;
