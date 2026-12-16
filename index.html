@@ -249,15 +249,15 @@
 <article class="feature-card"><span class="feature-num">02</span><span aria-hidden="true" class="feature-symbol">⌁</span><h3>She learns your business</h3><p>With your approved information, Kate can explain services, hours, and the next step for a caller.</p></article>
 <article class="feature-card"><span class="feature-num">03</span><span aria-hidden="true" class="feature-symbol">✳</span><h3>She takes a helpful message</h3><p>For requests she cannot complete, Kate can collect appropriate callback details for your team.</p></article>
 <article class="feature-card"><span class="feature-num">04</span><span aria-hidden="true" class="feature-symbol">↗</span><h3>She knows when to hand off</h3><p>When a caller needs a person, Kate takes a message and a callback request for your team. Live call transfers are not available yet.</p></article>
-<article class="feature-card"><span class="feature-num">05</span><span aria-hidden="true" class="feature-symbol">≡</span><h3>She keeps you informed</h3><p>Planned call summaries help your team understand why someone called and what follow-up may be needed.</p></article>
-<article class="feature-card"><span class="feature-num">06</span><span aria-hidden="true" class="feature-symbol">◇</span><h3>She works to your rules</h3><p>You decide what Kate may say or do, which information she can use, and which requests need human approval.</p></article>
+<article class="feature-card"><span class="feature-num">05</span><span aria-hidden="true" class="feature-symbol">≡</span><h3>She keeps you informed</h3><p>Call summaries in Kate Inbox help your team understand why someone called and what follow-up may be needed.</p></article>
+<article class="feature-card"><span class="feature-num">06</span><span aria-hidden="true" class="feature-symbol">◇</span><h3>She works to your rules</h3><p>You decide what Kate may say and which information she can use. Every request she takes goes to your team.</p></article>
 </div>
 </section>
 <section class="how-section" id="how-it-works">
 <div class="section-wrap how-layout">
 <div class="how-lead"><p class="section-eyebrow">HOW IT WORKS</p><h2>Hiring Kate should<br/><span>feel simple.</span></h2><p>One helpful front desk presence, carefully configured for your business.</p><a class="text-link" href="#pilot">See the pilot approach <span aria-hidden="true">↗</span></a></div>
 <div class="steps">
-<div class="step"><div class="step-marker">01</div><div><h3>Introduce Kate to your business</h3><p>Provide your approved greeting, services, hours, frequently asked questions, and escalation rules.</p></div></div>
+<div class="step"><div class="step-marker">01</div><div><h3>Introduce Kate to your business</h3><p>Provide your approved greeting, services, hours, frequently asked questions, and instructions for calls.</p></div></div>
 <div class="step"><div class="step-marker">02</div><div><h3>Let callers speak naturally</h3><p>Kate responds to supported questions, takes appropriate messages, and recognizes when she should involve a person.</p></div></div>
 <div class="step"><div class="step-marker">03</div><div><h3>Stay informed and in control</h3><p>Review relevant call outcomes and improve how Kate helps—within your privacy and permission rules.</p></div></div>
 </div>
@@ -349,14 +349,14 @@
 </div>
 <div aria-label="Choose how your business will connect its phone number" class="onboard-options" role="group">
 <button aria-controls="new-number-panel" aria-pressed="false" class="onboard-option" data-onboard="new" id="option-new" type="button">
-<span aria-hidden="true" class="onboard-option-icon">＋</span><span class="onboard-option-content"><strong>Get a new business number</strong><small>Starting fresh? Choose a local or toll-free number for Kate.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
+<span aria-hidden="true" class="onboard-option-icon">＋</span><span class="onboard-option-content"><strong>Get a new business number</strong><small>Starting fresh? Kate gets a new local US or Canadian number.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 <button aria-controls="existing-number-panel" aria-pressed="false" class="onboard-option" data-onboard="existing" id="option-existing" type="button">
 <span aria-hidden="true" class="onboard-option-icon">↪</span><span class="onboard-option-content"><strong>Forward my existing number</strong><small>Kate gets her own number; your phone provider forwards your calls to it.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 </div>
 <div aria-labelledby="option-new" class="onboard-flow" hidden="" id="new-number-panel" role="region">
-<div class="onboard-flow-head"><div><span class="flow-kicker">NEW NUMBER SETUP</span><h3>Let's find Kate a business line.</h3><p>These preferences help us prepare a number search when live onboarding opens.</p></div><span class="onboard-step-tag">STEP 02 / PREFERENCES</span></div>
+<div class="onboard-flow-head"><div><span class="flow-kicker">NEW NUMBER SETUP</span><h3>Let's find Kate a business line.</h3><p>Kate's number is assigned automatically during setup.</p></div><span class="onboard-step-tag">STEP 02 / PREFERENCES</span></div>
 <form class="onboard-form" id="new-number-form" novalidate="">
 <fieldset aria-label="Number type" class="number-kind"><legend>What kind of number would you like?</legend><label class="kind-option"><input checked="" name="number-kind" type="radio" value="local"/> <span>Local number</span></label><label class="kind-option"><input name="number-kind" type="radio" value="tollfree"/> <span>Toll-free number</span></label></fieldset>
 <div class="field-row" id="area-code-row"><label for="area-code">Preferred area code <small>(optional)</small></label><input aria-describedby="area-code-hint" autocomplete="off" id="area-code" inputmode="numeric" maxlength="3" pattern="[0-9]{3}" placeholder="e.g. 612"/><small class="field-hint" id="area-code-hint">Area-code preferences are not guaranteed. Availability will depend on the phone provider.</small></div>
@@ -373,7 +373,7 @@
 <button class="button button-primary setup-button" type="submit">Preview connection steps <span aria-hidden="true">↗</span></button>
 </form>
 </div>
-<div aria-live="polite" class="onboard-result" hidden="" id="onboard-result"><div><span class="flow-kicker">YOUR SETUP PREVIEW</span><h3 id="onboard-result-title">Your Kate setup</h3><p id="onboard-result-summary"></p></div><ol id="onboard-result-steps"></ol><p class="onboard-result-note"><strong>Preview only:</strong> No account is created, no number is reserved, and no calls are forwarded. Live activation will require verified ownership, supported provider access and your approval.</p></div>
+<div aria-live="polite" class="onboard-result" hidden="" id="onboard-result"><div><span class="flow-kicker">YOUR SETUP PREVIEW</span><h3 id="onboard-result-title">Your Kate setup</h3><p id="onboard-result-summary"></p></div><ol id="onboard-result-steps"></ol><p class="onboard-result-note"><strong>Preview only:</strong> No account is created, no number is reserved, and no calls are forwarded. Live activation will require a successful test call and your approval.</p></div>
 <div class="onboard-foot"><span aria-hidden="true">✳</span> Both paths lead to your private Kate Inbox and a test call before activation.</div>
 </div>
 <p class="onboard-disclaimer">OmaeAI customer onboarding is in development. This prototype demonstrates the intended experience; telephone provisioning, billing, account registration and CRM synchronization are not yet live.</p>
