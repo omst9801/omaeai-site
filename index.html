@@ -201,7 +201,7 @@
 <div class="eyebrow"><span aria-hidden="true" class="status-dot"></span> INTRODUCING KATE <span class="eyebrow-pilot">PRIVATE PILOT IN DEVELOPMENT</span></div>
 <h1 id="hero-title">Meet Kate.<br/><em>One hello. Many languages.</em></h1>
 <p class="hero-subtitle">Make language one less barrier to growing your business. Kate answers calls in English today. Latin American Spanish and Canadian French are in testing; each language is offered only after it passes our call tests—without robotic phone menus.</p>
-<p class="hero-global-note"><span aria-hidden="true" class="global-globe">◎</span><span><strong>Designed for businesses beyond borders.</strong> International phone-number setup, existing-number connections, and eligible porting are in development. Availability will vary by country and provider. <a href="#hire-kate">Explore international setup</a></span></p>
+<p class="hero-global-note"><span aria-hidden="true" class="global-globe">◎</span><span><strong>Designed for businesses beyond borders.</strong> International phone-number setup is in development. Availability will vary by country and provider.<a href="#hire-kate">Explore international setup</a></span></p>
 <div class="hero-actions"><a class="button button-primary" href="#hire-kate">Hire Kate <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#capabilities">Why businesses choose Kate <span aria-hidden="true">↓</span></a></div>
 <div aria-label="Kate benefits" class="hero-proof"><span><span class="proof-icon">✓</span> English at launch · Spanish & French in testing</span><span><span class="proof-icon">✓</span> Your own dedicated Kate number</span><span><span class="proof-icon">✓</span> Trained for your business</span></div>
 </div>
@@ -311,7 +311,7 @@
 <div class="onboard-header-copy">
 <p class="section-eyebrow">THE SIMPLEST WAY TO GET STARTED</p>
 <h2 id="onboard-title">Your business. <span>Your number.</span> Your Kate.</h2>
-<p>Kate answers on her own dedicated number. Using your existing business number (forwarding or porting) is in development. Choose a path below to preview how setup will work.</p>
+<p>Kate answers on her own dedicated Kate number. Already have a business number? If your phone provider offers call forwarding, you can forward it to Kate's number. Number porting is not offered. Choose a path below to preview how setup will work.</p>
 </div>
 <div class="onboard-premise"><span aria-hidden="true" class="onboard-premise-icon">✳</span><strong>One friendly receptionist</strong><small>Two flexible ways to connect</small></div>
 </div>
@@ -346,14 +346,14 @@
 <option value="ZA" data-dial="+27">South Africa (+27)</option>
 <option value="OTHER" data-dial="">Other country / request review</option>
 </select><small class="field-hint" id="service-country-hint">Choose where your business receives calls. This preview does not verify service availability.</small></div>
-<div class="intl-country-context"><span class="intl-country-badge">International availability varies</span><strong id="service-dial-code">International dialing code +1</strong><p id="service-country-context">The selected country determines the dialing code and the setup information shown below. Numbers, SIP connections, forwarding and porting must be checked with local providers before activation.</p></div>
+<div class="intl-country-context"><span class="intl-country-badge">International availability varies</span><strong id="service-dial-code">International dialing code +1</strong><p id="service-country-context">The selected country determines the dialing code and the setup information shown below. Numbers and call forwarding must be checked with local providers before activation.</p></div>
 </div>
 <div aria-label="Choose how your business will connect its phone number" class="onboard-options" role="group">
 <button aria-controls="new-number-panel" aria-pressed="false" class="onboard-option" data-onboard="new" id="option-new" type="button">
 <span aria-hidden="true" class="onboard-option-icon">＋</span><span class="onboard-option-content"><strong>Get a new business number</strong><small>Starting fresh? Choose a local or toll-free number for Kate.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 <button aria-controls="existing-number-panel" aria-pressed="false" class="onboard-option" data-onboard="existing" id="option-existing" type="button">
-<span aria-hidden="true" class="onboard-option-icon">↪</span><span class="onboard-option-content"><strong>Use my existing number</strong><small>In development: forwarding or porting the number your customers already call.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
+<span aria-hidden="true" class="onboard-option-icon">↪</span><span class="onboard-option-content"><strong>Forward my existing number</strong><small>Kate gets her own number; your phone provider forwards your calls to it.</small></span><span aria-hidden="true" class="onboard-option-arrow">↗</span>
 </button>
 </div>
 <div aria-labelledby="option-new" class="onboard-flow" hidden="" id="new-number-panel" role="region">
@@ -365,17 +365,17 @@
 </form>
 </div>
 <div aria-labelledby="option-existing" class="onboard-flow" hidden="" id="existing-number-panel" role="region">
-<div class="onboard-flow-head"><div><span class="flow-kicker">EXISTING NUMBER SETUP</span><h3>Using your existing number is in development.</h3><p>This preview shows the steps we expect it to need with your phone provider.</p></div><span class="onboard-step-tag">STEP 02 / CONNECTION</span></div>
+<div class="onboard-flow-head"><div><span class="flow-kicker">EXISTING NUMBER SETUP</span><h3>Forward your existing number to Kate.</h3><p>Call forwarding is a feature of your phone provider. This preview shows the steps.</p></div><span class="onboard-step-tag">STEP 02 / CONNECTION</span></div>
 <form class="onboard-form" id="existing-number-form">
 <div class="onboard-fields"><div class="field-row"><label for="company-phone">Business phone number</label><input aria-describedby="existing-number-hint" autocomplete="off" id="company-phone" inputmode="tel" placeholder="(612) 555-0100" type="tel"/><small class="field-hint" id="existing-number-hint">Enter a sample number for this preview. No verification or routing changes will occur.</small></div>
 <div class="field-row"><label for="phone-provider">Current phone provider</label><select id="phone-provider" required=""><option value="">Select your provider</option><option>Vonage</option><option>RingCentral</option><option>Nextiva</option><option>Google Voice</option><option>Microsoft Teams Phone</option><option>Other / not sure</option><option>Other international provider</option></select><small class="field-hint">The available setup methods vary by provider.</small></div></div>
-<fieldset class="connection-method"><legend>How would you like Kate to answer?</legend><label><input checked="" name="connection-method" type="radio" value="forward"/> Forward calls to Kate <small>Typically the easiest first step</small></label><label><input name="connection-method" type="radio" value="integrate"/> Connect my phone system <small>For compatible SIP or PBX systems</small></label><label><input name="connection-method" type="radio" value="port"/> Transfer (port) my number <small>Move an eligible number to a supported provider, subject to approval</small></label></fieldset>
-<p class="port-help" id="port-help" hidden><strong>Porting is a separate process.</strong> We would verify ownership and provider eligibility, obtain authorization, explain timing and possible service impacts, and confirm the number remains active with your current provider until the transfer is scheduled. This preview cannot submit a port request.</p>
+<fieldset class="connection-method"><legend>How would you like Kate to answer?</legend><label><input checked="" name="connection-method" type="radio" value="forward"/> Forward calls to Kate <small>Set up with your phone provider</small></label></fieldset>
+<p class="port-help" id="port-help" hidden>Number porting is not offered.</p>
 <button class="button button-primary setup-button" type="submit">Preview connection steps <span aria-hidden="true">↗</span></button>
 </form>
 </div>
-<div aria-live="polite" class="onboard-result" hidden="" id="onboard-result"><div><span class="flow-kicker">YOUR SETUP PREVIEW</span><h3 id="onboard-result-title">Your Kate setup</h3><p id="onboard-result-summary"></p></div><ol id="onboard-result-steps"></ol><p class="onboard-result-note"><strong>Preview only:</strong> No account is created, no number is reserved or ported, and no calls are forwarded. Live activation will require verified ownership, supported provider access and your approval.</p></div>
-<div class="onboard-foot"><span aria-hidden="true">✳</span> Both paths eventually lead to your private Kate Inbox, optional CRM connections and a test call before activation.</div>
+<div aria-live="polite" class="onboard-result" hidden="" id="onboard-result"><div><span class="flow-kicker">YOUR SETUP PREVIEW</span><h3 id="onboard-result-title">Your Kate setup</h3><p id="onboard-result-summary"></p></div><ol id="onboard-result-steps"></ol><p class="onboard-result-note"><strong>Preview only:</strong> No account is created, no number is reserved, and no calls are forwarded. Live activation will require verified ownership, supported provider access and your approval.</p></div>
+<div class="onboard-foot"><span aria-hidden="true">✳</span> Both paths lead to your private Kate Inbox and a test call before activation.</div>
 </div>
 <p class="onboard-disclaimer">OmaeAI customer onboarding is in development. This prototype demonstrates the intended experience; telephone provisioning, billing, account registration and CRM synchronization are not yet live.</p>
 </section>
@@ -475,19 +475,14 @@
     if(!provider){document.getElementById('phone-provider').focus();document.getElementById('phone-provider').reportValidity();return}
     const method=document.querySelector('input[name="connection-method"]:checked')?.value;
     const ending=digits.slice(-4);
-    const conn=method==='forward'?'call forwarding':method==='port'?'a number transfer (porting) request':'a compatible phone-system integration';
-    const process=method==='port' ? [
-      'Create your secure OmaeAI business profile and verify number ownership, eligibility, and porting support.',
-      'Obtain the required authorization, account details and any provider documents through a secure workflow.',
-      'Confirm transfer timing, service continuity, emergency calling requirements and eligibility to port out later.',
-      'Keep the existing service active until the approved transfer; test Kate and confirm activation when the transfer completes.'
-    ] : [
+    const conn='call forwarding';
+    const process=[
       'Create your secure OmaeAI business profile and verify that you control the number.',
-      method==='forward'?'Follow provider-specific forwarding instructions; no change happens automatically.':'Check provider compatibility, administrator approval and SIP/PBX requirements.',
+      'Follow provider-specific forwarding instructions; no change happens automatically.',
       'Configure Kate and choose whether calls go to Kate always, after hours, or when unanswered (where supported).',
       'Make a test call, confirm the fallback path, and explicitly approve activation.'
     ];
-    showResult(method==='port'?'Transfer your existing number to Kate (in development)':'Your existing number (in development)',`Your example business number ending in ${ending} uses ${provider}. You selected ${conn}.`,process);
+    showResult('Call forwarding from your existing number',`Your example business number ending in ${ending} uses ${provider}. You selected ${conn}.`,process);
   });
 })();
 </script>
@@ -528,9 +523,9 @@ function refresh(){
  if(intl)area.value='';
  dialLabel.textContent=dial()?L('International dialing code ','Prefijo internacional ','Indicatif international ')+dial():L('Country requires manual review','El país requiere revisión manual','Le pays nécessite une vérification manuelle');
  countryContext.textContent=L(
- 'The selected country determines the dialing code. Number purchases, SIP routing, forwarding and porting depend on local provider eligibility; this is a preview, not an availability check.',
- 'El país elegido determina el prefijo. Comprar números, conectar SIP, desviar y portar depende de la elegibilidad del proveedor local. Esta demostración no comprueba la disponibilidad.',
- "Le pays choisi détermine l'indicatif. L'achat de numéros, le routage SIP, le transfert d'appels et le portage dépendent de l'opérateur local. Ceci n'est pas une vérification de disponibilité."
+ 'The selected country determines the dialing code. Number purchases and call forwarding depend on local provider eligibility; this is a preview, not an availability check.',
+ 'El país elegido determina el prefijo. Comprar números y desviar llamadas depende de la elegibilidad del proveedor local. Esta demostración no comprueba la disponibilidad.',
+ "Le pays choisi détermine l'indicatif. L'achat de numéros et le renvoi d'appels dépendent de l'opérateur local. Ceci n'est pas une vérification de disponibilité."
  );
  hint.textContent=L('Enter a sample number starting with '+(dial()||'the international code, for example +33')+'. No verification or routing changes will occur.',
  'Introduce un número de ejemplo que empiece por '+(dial()||'el prefijo internacional, por ejemplo +33')+'. No se verificará ni se modificarán las llamadas.',
@@ -579,19 +574,14 @@ existingForm.addEventListener('submit',event=>{
  }
  if(!providerChoice.value){providerChoice.reportValidity();return;}
  const method=document.querySelector('input[name="connection-method"]:checked')?.value||'integrate';
- const methodLabel=method==='port'?L('number porting','portabilidad del número','portage du numéro'):method==='forward'?L('call forwarding','desvío de llamadas','transfert d’appels'):L('SIP / phone-system integration','integración SIP o central telefónica','intégration SIP ou système téléphonique');
+ const methodLabel=L('call forwarding','desvío de llamadas','transfert d’appels');
  const provider=providerChoice.value;
  display(
- L('Your existing number (in development) — preview','Tu número actual (en desarrollo): vista previa','Votre numéro actuel (en développement) : aperçu'),
+ L('Call forwarding from your existing number — preview','Desvío de llamadas desde tu número actual: vista previa','Renvoi d’appels depuis votre numéro actuel : aperçu'),
  L('Example number ending in ','Número de ejemplo que termina en ','Exemple de numéro se terminant par ')+cleaned.slice(-4)+'. '+L('Country: ','País: ','Pays : ')+countryName()+'. '+L('Provider: ','Proveedor: ','Opérateur : ')+provider+'. '+L('Method: ','Método: ','Méthode : ')+methodLabel+'.',
- method==='port'?[
- L('Verify number ownership, country-specific porting eligibility, and receiving-provider support.','Verifica la titularidad, la elegibilidad de portabilidad en el país y la compatibilidad del receptor.','Vérifiez la propriété, l’admissibilité locale au portage et la compatibilité de l’opérateur destinataire.'),
- L('Obtain the legally required authorization and documents through a secure process.','Obtén autorización y documentos necesarios por un proceso seguro.','Obtenez les autorisations et documents nécessaires via une procédure sécurisée.'),
- L('Confirm fees, estimated timeline, and continuity requirements; keep the current service active until the transfer is scheduled.','Confirma cargos, plazos y continuidad; conserva el servicio actual hasta programar el traslado.','Confirmez les frais, délais et exigences de continuité ; conservez le service actuel jusqu’au portage prévu.'),
- L('Test Kate and authorize activation after the transfer is confirmed.','Prueba a Kate y autoriza la activación tras confirmar el traslado.','Testez Kate et autorisez l’activation après confirmation du portage.')
- ]:[
- L('Verify that you control the existing number and that your provider supports the selected method.','Verifica la titularidad del número y que tu proveedor admite el método elegido.','Vérifiez que vous contrôlez le numéro et que votre opérateur prend en charge la méthode choisie.'),
- method==='forward'?L('Confirm domestic or international forwarding availability and potential carrier charges.','Comprueba si el desvío local o internacional está disponible y sus posibles cargos.','Vérifiez si le transfert local ou international est disponible et ses éventuels coûts.'):L('Check SIP/PBX compatibility, technical routing, and administrator approvals.','Comprueba compatibilidad SIP/PBX, enrutamiento y permisos del administrador.','Vérifiez la compatibilité SIP/PBX, le routage technique et les autorisations administratives.'),
+ [
+ L('Verify that you control the existing number and that your provider offers call forwarding.','Verifica la titularidad del número y que tu proveedor ofrece desvío de llamadas.','Vérifiez que vous contrôlez le numéro et que votre opérateur propose le renvoi d’appels.'),
+ L('Confirm domestic or international forwarding availability and potential carrier charges.','Comprueba si el desvío local o internacional está disponible y sus posibles cargos.','Vérifiez si le transfert local ou international est disponible et ses éventuels coûts.'),
  L('Set Kate’s business knowledge, language settings, message and callback handling, and privacy permissions.','Configura los conocimientos, idiomas, manejo de mensajes y devoluciones de llamada, y permisos de privacidad de Kate.','Configurez les connaissances de Kate, ses langues, la gestion des messages et des rappels, et ses autorisations de confidentialité.'),
  L('Test the incoming route and explicitly approve service activation.','Prueba la ruta de entrada y autoriza expresamente la activación.','Testez l’acheminement des appels entrants et approuvez explicitement l’activation.')
  ]);
