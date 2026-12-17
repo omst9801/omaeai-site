@@ -251,7 +251,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           industry: 'BUSINESS', scenario: 'CALL', language: 'LANGUAGE', portrait: 'Your AI receptionist.', cta: 'Hire Kate',
           industries: { hvac: 'Heating & cooling', bakery: 'Bakery', legal: 'Legal', dental: 'Dental', realestate: 'Real estate' },
           scenarios: { 'hvac-urgent': 'No heat, young kids', hvac: 'Routine service', 'bakery-wedding': 'Wedding cake emergency', bakery: 'Birthday cake', 'legal-deadline': 'Lawsuit deadline' },
-          sub: 'Sample call · fictional business and caller', kate: 'KATE', caller: 'CALLER',
+          sub: 'Sample call · fictional business and caller', subRec: 'Recorded call with Kate · fictional business · the caller is an AI-generated voice', kate: 'KATE', caller: 'CALLER',
           kindScript: 'Script preview', kindVerified: 'Recorded call',
           soon: '<strong>Script preview — not a recording.</strong> The audio is added once it is recorded with Kate’s real voice and approved.',
           walk: 'Walk through the call', walkAgain: 'Walk through again', play: 'Play the conversation', pause: 'Pause', replay: 'Play from the start', seek: 'Playback position',
@@ -273,7 +273,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           industry: 'NEGOCIO', scenario: 'LLAMADA', language: 'IDIOMA', portrait: 'Tu recepcionista con IA.', cta: 'Contrata a Kate',
           industries: { hvac: 'Climatización', bakery: 'Pastelería', legal: 'Legal', dental: 'Dental', realestate: 'Bienes raíces' },
           scenarios: { 'hvac-urgent': 'Sin calefacción, niños pequeños', hvac: 'Servicio de rutina', 'bakery-wedding': 'Emergencia de pastel de bodas', bakery: 'Pastel de cumpleaños', 'legal-deadline': 'Plazo de una demanda' },
-          sub: 'Llamada de ejemplo · negocio y cliente ficticios', kate: 'KATE', caller: 'CLIENTE',
+          sub: 'Llamada de ejemplo · negocio y cliente ficticios', subRec: 'Llamada grabada con Kate · negocio ficticio · la voz del cliente es generada por IA', kate: 'KATE', caller: 'CLIENTE',
           kindScript: 'Vista previa del guion', kindVerified: 'Llamada grabada',
           soon: '<strong>Vista previa del guion, no es una grabación.</strong> El audio se agrega cuando esté grabado con la voz real de Kate y aprobado.',
           walk: 'Recorrer la llamada', walkAgain: 'Recorrer de nuevo', play: 'Reproducir la conversación', pause: 'Pausa', replay: 'Reproducir desde el inicio', seek: 'Posición de reproducción',
@@ -295,7 +295,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           industry: 'ENTREPRISE', scenario: 'APPEL', language: 'LANGUE', portrait: 'Votre réceptionniste IA.', cta: 'Engagez Kate',
           industries: { hvac: 'Chauffage', bakery: 'Pâtisserie', legal: 'Juridique', dental: 'Dentaire', realestate: 'Immobilier' },
           scenarios: { 'hvac-urgent': 'Plus de chauffage, jeunes enfants', hvac: 'Entretien courant', 'bakery-wedding': 'Urgence gâteau de mariage', bakery: 'Gâteau d’anniversaire', 'legal-deadline': 'Délai de poursuite' },
-          sub: 'Appel type · entreprise et appelant fictifs', kate: 'KATE', caller: 'APPELANT',
+          sub: 'Appel type · entreprise et appelant fictifs', subRec: 'Appel enregistré avec Kate · entreprise fictive · la voix de l’appelant est générée par IA', kate: 'KATE', caller: 'APPELANT',
           kindScript: 'Aperçu du script', kindVerified: 'Appel enregistré',
           soon: '<strong>Aperçu du script, pas un enregistrement.</strong> L’audio sera ajouté une fois enregistré avec la vraie voix de Kate et approuvé.',
           walk: 'Parcourir l’appel', walkAgain: 'Parcourir de nouveau', play: 'Écouter la conversation', pause: 'Pause', replay: 'Reprendre au début', seek: 'Position de lecture',
@@ -480,17 +480,17 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
     const u = ui(), scen = data.scenarios[industry] || [industry];
     if (!scen.includes(scenario)) scenario = scen[0];
     staticText();
-    buttons($('industries'), data.industries.map(i => [i, u.industries[i]]), industry, v => { industry = v; scenario = ''; update(); }, 'tile', true);
+    buttons($('industries'), data.industries.map(i => [i, u.industries[i]]), industry, v => { industry = v; scenario = ''; update(); if ((data.scenarios[v] || [v]).length < 2) toDemo(); }, 'tile', true);
     $('scenario-pick').hidden = scen.length < 2;
-    buttons($('scenarios'), scen.map(s => [s, u.scenarios[s] || s]), scenario, v => { scenario = v; update(); }, 'chip');
-    buttons($('languages'), data.languages.map(l => [l, LANGS[l]]), lang, v => { lang = v; update(); }, 'chip');
+    buttons($('scenarios'), scen.map(s => [s, u.scenarios[s] || s]), scenario, v => { scenario = v; update(); toDemo(); }, 'chip');
+    buttons($('languages'), data.languages.map(l => [l, LANGS[l]]), lang, v => { lang = v; update(); toDemo(); }, 'chip');
     demo = data.demos[scenario + '-' + lang] || data.demos[scenario + '-en'] || data.demos['hvac-urgent-en'];
     turns = demo.turns.map(norm);
     $('demo-title').textContent = demo.business.replace(' (fictional)', '') + ' — ' + demo.title;
-    $('demo-sub').textContent = u.sub;
     // the player only for an approved recording — or, in the owner's LOCAL review (?review=1), a recorded call awaiting approval
     const pending = demo.status === 'review' && q.get('review') === '1' && !!demo.audio;
     const ok = (demo.status === 'verified' && !!demo.audio) || pending;
+    $('demo-sub').textContent = ok ? u.subRec : u.sub;   // a recording says the caller is an AI voice (Kate is real)
     $('kind').className = 'pill ' + (ok && !pending ? 'verified' : 'script');
     $('kind').textContent = pending ? u.kindVerified + ' · pending approval' : ok ? u.kindVerified : u.kindScript;
     $('langnote').hidden = demo.lang === 'en'; $('langnote').textContent = u.langnote;   // es/fr call languages: in verification
@@ -499,6 +499,8 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
     cv.setAttribute('aria-label', u.seek); setPlay(false);
     resetCall();
   }
+  // phones only: the player sits below the pickers, so after a pick by the visitor scroll the chosen demo into view
+  function toDemo() { if (window.matchMedia('(max-width: 720px)').matches) $('demo-title').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   function update() { history.replaceState(null, '', '?' + new URLSearchParams({ industry, call: scenario, lang })); render(); }
   fetch('demos.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     data = d; if (!data.industries.includes(industry)) industry = data.industries[0]; if (!data.languages.includes(lang)) lang = 'en'; render();
