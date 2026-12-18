@@ -355,7 +355,7 @@
 </button>
 </div>
 <div aria-labelledby="option-new" class="onboard-flow" hidden="" id="new-number-panel" role="region">
-<div class="onboard-flow-head"><div><span class="flow-kicker">NEW NUMBER SETUP</span><h3>Let's find Kate a business line.</h3><p>Kate's number is assigned automatically during setup.</p></div><span class="onboard-step-tag">STEP 02 / PREFERENCES</span></div>
+<div class="onboard-flow-head"><div><span class="flow-kicker">NEW NUMBER SETUP</span><h3>Let's find Kate a business line.</h3><p>Kate's number is assigned during setup.</p></div><span class="onboard-step-tag">STEP 02 / PREFERENCES</span></div>
 <form class="onboard-form" id="new-number-form" novalidate="">
 <fieldset aria-label="Number type" class="number-kind"><legend>What kind of number would you like?</legend><label class="kind-option"><input checked="" name="number-kind" type="radio" value="local"/> <span>Local number</span></label></fieldset>
 <div class="field-row" id="area-code-row"><label for="area-code">Preferred area code <small>(optional)</small></label><input aria-describedby="area-code-hint" autocomplete="off" id="area-code" inputmode="numeric" maxlength="3" pattern="[0-9]{3}" placeholder="e.g. 612"/><small class="field-hint" id="area-code-hint">Area-code preferences are not guaranteed. Availability will depend on the phone provider.</small></div>
@@ -455,7 +455,7 @@
     const details=kind==='tollfree'?'You prefer a toll-free number for your business.':`You prefer a local number${digits?' with area code '+digits:''}.`;
     showResult('Get a new number for Kate',details,[
       'Create your secure OmaeAI business profile and choose a plan.',
-      'Kate is assigned a new local US or Canadian number automatically during setup.',
+      'Kate is assigned a new local US or Canadian number during setup.',
       'Configure Kate, set up Kate Inbox, and make a test call before activation.'
     ]);
   });
@@ -555,7 +555,7 @@ numberForm.addEventListener('submit',event=>{
  L('Country: ','País: ','Pays : ')+countryName()+'. '+(kind==='tollfree'?L('Toll-free preference.','Preferencia por un número gratuito.','Préférence pour un numéro gratuit.'):L('Local-number preference.','Preferencia por un número local.','Préférence pour un numéro local.'))+' '+L('This is a preview; nothing is reserved.','Es una vista previa; no se reserva nada.','Ceci est un aperçu; rien n’est réservé.'),
  [
  L('Create a secure OmaeAI account and select a subscription.','Crea una cuenta segura de OmaeAI y selecciona un plan.','Créez un compte OmaeAI sécurisé et choisissez un abonnement.'),
- L('Kate is assigned a new local US or Canadian number automatically during setup.','A Kate se le asigna automáticamente un número local nuevo de EE. UU. o Canadá durante la configuración.','Un nouveau numéro local américain ou canadien est attribué automatiquement à Kate pendant la configuration.'),
+ L('Kate is assigned a new local US or Canadian number during setup.','A Kate se le asigna automáticamente un número local nuevo de EE. UU. o Canadá durante la configuración.','Un nouveau numéro local américain ou canadien est attribué à Kate pendant la configuration.'),
   L('Train Kate, complete a test call, and explicitly approve activation.','Configura a Kate, realiza una llamada de prueba y autoriza la activación.','Formez Kate, effectuez un appel test et approuvez explicitement l’activation.')
  ]);
 },true);
