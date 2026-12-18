@@ -167,7 +167,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
 <div class="wrap">
   <header class="top">
     <a class="brand" href="../">Omae<span>AI</span></a>
-    <a class="cta" id="cta-top" href="https://app.omaeai.com/#start"></a>
+    <a class="cta" id="cta-top" href="../#early-access"></a>
   </header>
   <main>
     <section class="hero" aria-labelledby="title">
@@ -208,7 +208,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           <div class="labels"><span id="j1"></span><span id="j2"></span><span id="j3"></span></div>
         </div>
         <ol class="transcript" id="transcript" aria-live="polite"></ol>
-        <div class="after" id="after"><p id="after-text"></p><a class="cta" id="cta-after" href="https://app.omaeai.com/#start"></a></div>
+        <div class="after" id="after"><p id="after-text"></p><a class="cta" id="cta-after" href="../#early-access"></a></div>
       </div>
       <div class="col">
         <div class="card inbox" id="inbox-card" aria-labelledby="inbox-title" aria-live="polite">
@@ -229,13 +229,13 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
     <section class="bottom">
       <h2 id="bottom-title"></h2>
       <p class="sub2" id="bottom-sub"></p>
-      <a class="cta" id="cta-bottom" href="https://app.omaeai.com/#start" style="font-size:17px;padding:15px 30px"></a>
+      <a class="cta" id="cta-bottom" href="../#early-access" style="font-size:17px;padding:15px 30px"></a>
       <p class="fine" id="bottom-fine"></p>
     </section>
   </main>
   <footer id="foot"></footer>
 </div>
-<div class="sticky"><a class="cta" id="cta-sticky" href="https://app.omaeai.com/#start"></a></div>
+<div class="sticky"><a class="cta" id="cta-sticky" href="../#early-access"></a></div>
 <script>
 // Hear Kate in Action: prerecorded demonstrations (no live calls, no per-play charges). A player appears ONLY for a
 // demo whose recording is approved (status "verified" in demos.json); its captions follow the recording's own
@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
   const UI = {
     en: { eyebrow: 'HEAR KATE IN ACTION', title: 'More than answering calls.', second: 'Because behind every call is a person.',
           trio: ['Kate listens.', 'Kate understands.', 'Kate takes action.'], live: 'On a call',
-          industry: 'BUSINESS', scenario: 'CALL', language: 'LANGUAGE', portrait: 'Your AI receptionist.', cta: 'Hire Kate',
+          industry: 'BUSINESS', scenario: 'CALL', language: 'LANGUAGE', portrait: 'Your AI receptionist.', cta: 'Request early access',
           industries: { hvac: 'Heating & cooling', bakery: 'Bakery', legal: 'Legal', dental: 'Dental', realestate: 'Real estate' },
           scenarios: { 'hvac-urgent': 'No heat, young kids', hvac: 'Routine service', 'bakery-wedding': 'Wedding cake emergency', bakery: 'Birthday cake', 'legal-deadline': 'Lawsuit deadline' },
           sub: 'Sample call · fictional business and caller', subRec: 'Recorded call with Kate · fictional business · the caller is an AI-generated voice', kate: 'KATE', caller: 'CALLER',
@@ -263,14 +263,14 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           stepKate: 'Request recorded', stepKateSub: 'by Kate, during the call', stepCal: 'Calendar checked', stepConf: 'Appointment confirmed', stepDisp: 'Technician dispatched',
           byKate: 'Kate', byTeam: 'Team · simulated',
           inboxFine: 'Fictional example. Kate records the request during the call and notes its urgency in her summary; your team confirms the appointment. Kate Inbox shows only the last four digits of the caller’s number.',
-          calKicker: 'KATE INBOX · CALENDAR', calTitle: 'Your team books the visit', simulated: 'Simulated', checking: 'Checking availability…', found: 'Open times found',
+          calKicker: 'SIMULATED CALENDAR', calTitle: 'Your team books the visit', simulated: 'Simulated', checking: 'Checking availability…', found: 'Open times found',
           confirmedBy: 'Confirmed by your team (simulated)', calFine: 'Simulated calendar, fictional data. Today Kate records requests; your team confirms them from Kate Inbox. Booking during the call is in development.',
           langnote: 'Spanish and French calls are in testing. This is a script preview of how Kate will sound; English is available today.',
-          after: 'Want Kate on your line?', bottom: 'Ready to hire Kate?', bottomSub: 'Kate listens. Kate understands. Kate takes action.', bottomFine: 'Planned for businesses in the United States and Canada. Not yet available to purchase.',
+          after: 'Want Kate on your line?', bottom: 'Want to be one of Kate’s first businesses?', bottomSub: 'Kate listens. Kate understands. Kate takes action.', bottomFine: 'Planned for businesses in the United States and Canada. Not yet available to purchase.',
           foot: '© OmaeAI. Demonstrations use fictional businesses, callers and calendars.' },
     es: { eyebrow: 'ESCUCHA A KATE EN ACCIÓN', title: 'Más que contestar llamadas.', second: 'Porque detrás de cada llamada hay una persona.',
           trio: ['Kate escucha.', 'Kate entiende.', 'Kate actúa.'], live: 'En llamada',
-          industry: 'NEGOCIO', scenario: 'LLAMADA', language: 'IDIOMA', portrait: 'Tu recepcionista con IA.', cta: 'Contrata a Kate',
+          industry: 'NEGOCIO', scenario: 'LLAMADA', language: 'IDIOMA', portrait: 'Tu recepcionista con IA.', cta: 'Solicita acceso anticipado',
           industries: { hvac: 'Climatización', bakery: 'Pastelería', legal: 'Legal', dental: 'Dental', realestate: 'Bienes raíces' },
           scenarios: { 'hvac-urgent': 'Sin calefacción, niños pequeños', hvac: 'Servicio de rutina', 'bakery-wedding': 'Emergencia de pastel de bodas', bakery: 'Pastel de cumpleaños', 'legal-deadline': 'Plazo de una demanda' },
           sub: 'Llamada de ejemplo · negocio y cliente ficticios', subRec: 'Llamada grabada con Kate · negocio ficticio · la voz del cliente es generada por IA', kate: 'KATE', caller: 'CLIENTE',
@@ -285,14 +285,14 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           stepKate: 'Solicitud registrada', stepKateSub: 'por Kate, durante la llamada', stepCal: 'Calendario revisado', stepConf: 'Cita confirmada', stepDisp: 'Técnico enviado',
           byKate: 'Kate', byTeam: 'Equipo · simulado',
           inboxFine: 'Ejemplo ficticio. Kate registra la solicitud durante la llamada y anota su urgencia en el resumen; tu equipo confirma la cita. Kate Inbox muestra solo los últimos cuatro dígitos del número del cliente.',
-          calKicker: 'KATE INBOX · CALENDARIO', calTitle: 'Tu equipo agenda la visita', simulated: 'Simulado', checking: 'Revisando disponibilidad…', found: 'Horarios libres encontrados',
+          calKicker: 'CALENDARIO SIMULADO', calTitle: 'Tu equipo agenda la visita', simulated: 'Simulado', checking: 'Revisando disponibilidad…', found: 'Horarios libres encontrados',
           confirmedBy: 'Confirmada por tu equipo (simulado)', calFine: 'Calendario simulado, datos ficticios. Hoy Kate registra solicitudes y tu equipo las confirma desde Kate Inbox. Agendar durante la llamada está en desarrollo.',
           langnote: 'Las llamadas en español y francés están en pruebas. Esta es una vista previa del guion; el inglés ya está disponible.',
-          after: '¿Quieres a Kate en tu línea?', bottom: '¿Listo para contratar a Kate?', bottomSub: 'Kate escucha. Kate entiende. Kate actúa.', bottomFine: 'Previsto para negocios en Estados Unidos y Canadá. Todavía no está disponible para comprar.',
+          after: '¿Quieres a Kate en tu línea?', bottom: '¿Quieres ser uno de los primeros negocios con Kate?', bottomSub: 'Kate escucha. Kate entiende. Kate actúa.', bottomFine: 'Previsto para negocios en Estados Unidos y Canadá. Todavía no está disponible para comprar.',
           foot: '© OmaeAI. Las demostraciones usan negocios, clientes y calendarios ficticios.' },
     fr: { eyebrow: 'ÉCOUTEZ KATE EN ACTION', title: 'Bien plus que répondre aux appels.', second: 'Parce que derrière chaque appel, il y a une personne.',
           trio: ['Kate écoute.', 'Kate comprend.', 'Kate agit.'], live: 'En appel',
-          industry: 'ENTREPRISE', scenario: 'APPEL', language: 'LANGUE', portrait: 'Votre réceptionniste IA.', cta: 'Engagez Kate',
+          industry: 'ENTREPRISE', scenario: 'APPEL', language: 'LANGUE', portrait: 'Votre réceptionniste IA.', cta: 'Demandez un accès anticipé',
           industries: { hvac: 'Chauffage', bakery: 'Pâtisserie', legal: 'Juridique', dental: 'Dentaire', realestate: 'Immobilier' },
           scenarios: { 'hvac-urgent': 'Plus de chauffage, jeunes enfants', hvac: 'Entretien courant', 'bakery-wedding': 'Urgence gâteau de mariage', bakery: 'Gâteau d’anniversaire', 'legal-deadline': 'Délai de poursuite' },
           sub: 'Appel type · entreprise et appelant fictifs', subRec: 'Appel enregistré avec Kate · entreprise fictive · la voix de l’appelant est générée par IA', kate: 'KATE', caller: 'APPELANT',
@@ -307,10 +307,10 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
           stepKate: 'Demande notée', stepKateSub: 'par Kate, pendant l’appel', stepCal: 'Calendrier vérifié', stepConf: 'Rendez-vous confirmé', stepDisp: 'Technicien envoyé',
           byKate: 'Kate', byTeam: 'Équipe · simulé',
           inboxFine: 'Exemple fictif. Kate note la demande pendant l’appel et son urgence dans son résumé; votre équipe confirme le rendez-vous. Kate Inbox n’affiche que les quatre derniers chiffres du numéro de l’appelant.',
-          calKicker: 'KATE INBOX · CALENDRIER', calTitle: 'Votre équipe planifie la visite', simulated: 'Simulé', checking: 'Vérification des disponibilités…', found: 'Plages libres trouvées',
+          calKicker: 'CALENDRIER SIMULÉ', calTitle: 'Votre équipe planifie la visite', simulated: 'Simulé', checking: 'Vérification des disponibilités…', found: 'Plages libres trouvées',
           confirmedBy: 'Confirmé par votre équipe (simulé)', calFine: 'Calendrier simulé, données fictives. Aujourd’hui, Kate note les demandes; votre équipe les confirme dans Kate Inbox. La réservation pendant l’appel est en développement.',
           langnote: 'Les appels en espagnol et en français sont en essai. Voici un aperçu du script; l’anglais est offert dès aujourd’hui.',
-          after: 'Vous voulez Kate sur votre ligne?', bottom: 'Prêt à engager Kate?', bottomSub: 'Kate écoute. Kate comprend. Kate agit.', bottomFine: 'Prévu pour les entreprises des États-Unis et du Canada. Pas encore offert à l’achat.',
+          after: 'Vous voulez Kate sur votre ligne?', bottom: 'Vous voulez être parmi les premières entreprises avec Kate?', bottomSub: 'Kate écoute. Kate comprend. Kate agit.', bottomFine: 'Prévu pour les entreprises des États-Unis et du Canada. Pas encore offert à l’achat.',
           foot: '© OmaeAI. Les démonstrations utilisent des entreprises, des appelants et des calendriers fictifs.' },
   };
   const MOOD = { panicked: 0.04, distressed: 0.08, anxious: 0.13, worried: 0.3, calmer: 0.52, hopeful: 0.72, relieved: 0.96 };
