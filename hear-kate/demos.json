@@ -1075,7 +1075,7 @@
    "turns": [
     {
      "who": "kate",
-     "text": "Comfort Heating and Cooling, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider ce matin?"
+     "text": "Comfort Heating and Cooling, bonjour, ici Kate, la réceptionniste virtuelle IA. Comment puis-je vous aider ce matin?"
     },
     {
      "who": "caller",
@@ -1553,7 +1553,7 @@
    "turns": [
     {
      "who": "kate",
-     "text": "Sweet Moments Bakery, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider?"
+     "text": "Sweet Moments Bakery, bonjour, ici Kate, la réceptionniste virtuelle IA. Comment puis-je vous aider?"
     },
     {
      "who": "caller",
@@ -2008,7 +2008,7 @@
     },
     {
      "who": "kate",
-     "text": "Gracias, Andrés. Registré una solicitud urgente de consulta por videollamada para mañana, con su plazo del viernes trece. Nuestro equipo de admisión le va a llamar para confirmar la hora con un abogado."
+     "text": "Gracias, Andrés. Registré una solicitud urgente de consulta por videollamada para mañana, con su plazo del viernes trece."
     },
     {
      "who": "caller",
@@ -2065,7 +2065,7 @@
    "turns": [
     {
      "who": "kate",
-     "text": "Summit Legal Services, bonjour, ici Kate, la réceptionniste virtuelle. Comment puis-je vous aider aujourd'hui?"
+     "text": "Summit Legal Services, bonjour, ici Kate, la réceptionniste virtuelle IA. Comment puis-je vous aider aujourd'hui?"
     },
     {
      "who": "caller",

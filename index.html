@@ -570,7 +570,7 @@ existingForm.addEventListener('submit',event=>{
  }
  if(!providerChoice.value){providerChoice.reportValidity();return;}
  const method=document.querySelector('input[name="connection-method"]:checked')?.value||'integrate';
- const methodLabel=L('call forwarding','desvío de llamadas','transfert d’appels');
+ const methodLabel=L('call forwarding','desvío de llamadas','renvoi d’appels');
  const provider=providerChoice.value;
  display(
  L('Call forwarding from your existing number — preview','Desvío de llamadas desde tu número actual: vista previa','Renvoi d’appels depuis votre numéro actuel : aperçu'),
