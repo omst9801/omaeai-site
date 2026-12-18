@@ -1,5 +1,5 @@
 {
- "_note": "Hear Kate in Action. Each demo is a SCRIPT until an approved recording exists: set audio to the file under hear-kate/audio/, duration in seconds, status \"verified\", and give each turn its start time \"t\" (seconds) from the recording's own transcript timestamps — the captions then follow the audio. Only verified demos show a player. Businesses, callers and the calendar are fictional; the team-side steps (confirmed, dispatched) are simulated. Kate records appointment REQUESTS; she never books or confirms on the call. 2026-12-18 (founder Decision 1): the three authentic English recordings are WITHHELD from the public page until corrected replacements are approved (each promised a callback). Originals: omaeai-inbox deploy/site/recordings-evidence-2026-12-18/.",
+ "_note": "Hear Kate in Action. Each demo is a SCRIPT until an approved recording exists: set audio to the file under hear-kate/audio/, duration in seconds, status \"verified\", and give each turn its start time \"t\" (seconds) from the recording's own transcript timestamps — the captions then follow the audio. Only verified demos show a player. Businesses, callers and the calendar are fictional; the team-side steps (confirmed, dispatched) are simulated. Kate records appointment REQUESTS; she never books or confirms on the call.",
  "industries": [
   "hvac",
   "bakery",
@@ -32,7 +32,7 @@
     ],
     [
      "kate",
-     "Lovely. Custom cakes need forty-eight hours' notice, so Saturday works. Is it for pickup or delivery?"
+     "Lovely. Custom cakes need forty-eight hours' notice, so Saturday is within that notice. Is it for pickup or delivery?"
     ],
     [
      "caller",
@@ -97,7 +97,7 @@
     ],
     [
      "kate",
-     "Good. I can take a service visit request for a technician. What's the address, and when would you prefer someone to come?"
+     "Good. I can take a service visit request for a technician. What's the address, and what day or time would you prefer?"
     ],
     [
      "caller",
@@ -209,7 +209,7 @@
     ],
     [
      "kate",
-     "Happy to help. I'll take a showing request for the agent. Is that the house at 24 Oak Lane?"
+     "Happy to help. I can take a showing request for the agent. Is that the house at 24 Oak Lane?"
     ],
     [
      "caller",
@@ -269,7 +269,7 @@
     ],
     [
      "kate",
-     "¡Con mucho gusto! Los pasteles personalizados necesitan cuarenta y ocho horas de anticipación, así que el sábado está bien. ¿Lo recoge o se lo enviamos?"
+     "¡Con mucho gusto! Los pasteles personalizados necesitan cuarenta y ocho horas de anticipación, así que el sábado está dentro de ese plazo. ¿Lo recoge o se lo enviamos?"
     ],
     [
      "caller",
@@ -446,7 +446,7 @@
     ],
     [
      "kate",
-     "Con gusto. Registro una solicitud de visita para el agente. ¿Es la casa de 24 Oak Lane?"
+     "Con gusto. Puedo registrar una solicitud de visita para el agente. ¿Es la casa de 24 Oak Lane?"
     ],
     [
      "caller",
@@ -506,7 +506,7 @@
     ],
     [
      "kate",
-     "Avec plaisir! Les gâteaux personnalisés demandent quarante-huit heures d’avance, donc samedi, c’est parfait. Vous passez le chercher ou on vous le livre?"
+     "Avec plaisir! Les gâteaux personnalisés demandent quarante-huit heures d’avance, donc samedi respecte ce délai. Vous passez le chercher ou on vous le livre?"
     ],
     [
      "caller",
@@ -683,7 +683,7 @@
     ],
     [
      "kate",
-     "Avec plaisir. Je note une demande de visite pour le courtier. C’est bien la maison au 24 Oak Lane?"
+     "Avec plaisir. Je peux noter une demande de visite pour le courtier. C’est bien la maison au 24 Oak Lane?"
     ],
     [
      "caller",
@@ -784,7 +784,7 @@
     },
     {
      "who": "kate",
-     "text": "Thank you, Marcus — 418 Birch Lane. Our emergency technicians start at seven, and no-heat calls with young children go to the top of the list. I'm marking this urgent for the on-call team right now. When would you prefer the visit?"
+     "text": "Thank you, Marcus — 418 Birch Lane. I'm noting that this is urgent for the team. What time would you prefer?"
     },
     {
      "who": "caller",
@@ -916,11 +916,11 @@
     },
     {
      "who": "kate",
-     "text": "Gracias, Miguel: 418 Birch Lane. Nuestros técnicos de emergencia empiezan a las siete, y las llamadas sin calefacción con niños pequeños tienen prioridad. Estoy marcando su caso como urgente para el equipo de guardia ahora mismo. ¿Le funciona a primera hora de esta mañana?"
+     "text": "Gracias, Miguel: 418 Birch Lane. Anoto que es urgente para el equipo. ¿A qué hora le gustaría?"
     },
     {
      "who": "caller",
-     "text": "Sí, mientras más temprano, mejor. Voy a estar en casa todo el día.",
+     "text": "Lo más temprano posible. Voy a estar en casa todo el día.",
      "mood": "hopeful",
      "fx": [
       "request"
@@ -1048,11 +1048,11 @@
     },
     {
      "who": "kate",
-     "text": "Merci, Marc : 418, rue des Bouleaux. Nos techniciens d'urgence commencent à sept heures, et les appels sans chauffage avec de jeunes enfants passent en priorité. J'indique tout de suite que c'est urgent pour l'équipe de garde. Est-ce que tôt ce matin vous conviendrait?"
+     "text": "Merci, Marc : 418, rue des Bouleaux. J'indique que c'est urgent pour l'équipe. À quel moment préférez-vous?"
     },
     {
      "who": "caller",
-     "text": "Oui, le plus tôt possible. Je suis à la maison toute la journée.",
+     "text": "Le plus tôt possible. Je suis à la maison toute la journée.",
      "mood": "hopeful",
      "fx": [
       "request"
@@ -1177,7 +1177,7 @@
     },
     {
      "who": "kate",
-     "text": "That sounds beautiful, and the sketch will really help — please bring it along. Wedding cakes are designed in a consultation with our cake designer, and I'm flagging yours as a priority because of your date. Would a weekday afternoon work for you to come in?"
+     "text": "That sounds beautiful, and the sketch will really help — please keep it handy. Wedding cakes are designed in a consultation with our cake designer, and I'm flagging yours as a priority because of your date. What days or times would suit you for a consultation?"
     },
     {
      "who": "caller",
@@ -1210,7 +1210,7 @@
     },
     {
      "who": "kate",
-     "text": "I'm so glad. Your wedding is going to be lovely — and so is your cake. Congratulations, Elena."
+     "text": "I'm so glad. Your wedding is going to be lovely. Congratulations, Elena."
     }
    ],
    "inbox": {
@@ -1303,7 +1303,7 @@
     },
     {
      "who": "kate",
-     "text": "Suena precioso, y el boceto va a ayudar muchísimo; por favor tráigalo. Los pasteles de boda se diseñan en una consulta con nuestra diseñadora, y voy a marcar la suya como prioritaria por la fecha. ¿Le quedaría bien venir una tarde entre semana?"
+     "text": "Suena precioso, y el boceto va a ayudar muchísimo; por favor téngalo a mano. Los pasteles de boda se diseñan en una consulta con nuestra diseñadora, y voy a marcar la suya como prioritaria por la fecha. ¿Qué días u horarios le quedarían bien para una consulta?"
     },
     {
      "who": "caller",
@@ -1336,7 +1336,7 @@
     },
     {
      "who": "kate",
-     "text": "Me alegra muchísimo. Su boda va a ser hermosa, y su pastel también. ¡Muchas felicidades, Valeria!"
+     "text": "Me alegra muchísimo. Su boda va a ser hermosa. ¡Muchas felicidades, Valeria!"
     }
    ],
    "inbox": {
@@ -1429,7 +1429,7 @@
     },
     {
      "who": "kate",
-     "text": "Ça s'annonce magnifique, et le croquis va beaucoup aider, apportez-le. Les gâteaux de mariage se conçoivent lors d'une consultation avec notre designer, et j'indique que la vôtre est prioritaire à cause de la date. Est-ce qu'un après-midi de semaine vous conviendrait?"
+     "text": "Ça s'annonce magnifique, et le croquis va beaucoup aider, gardez-le à portée de main. Les gâteaux de mariage se conçoivent lors d'une consultation avec notre designer, et j'indique que la vôtre est prioritaire à cause de la date. Quels jours ou quelles heures vous conviendraient pour une consultation?"
     },
     {
      "who": "caller",
@@ -1462,7 +1462,7 @@
     },
     {
      "who": "kate",
-     "text": "J'en suis ravie. Votre mariage sera magnifique, et votre gâteau aussi. Toutes mes félicitations, Émilie!"
+     "text": "J'en suis ravie. Votre mariage sera magnifique. Toutes mes félicitations, Émilie!"
     }
    ],
    "inbox": {
@@ -1522,7 +1522,7 @@
     },
     {
      "who": "kate",
-     "text": "I can hear this is worrying, and I'm glad you called. I can't give legal advice myself, but I can take a consultation request for our attorneys. So the attorney is prepared, may I ask a few basic questions?"
+     "text": "I can hear this is worrying, and I'm glad you called. I can't give legal advice myself, but I can take a consultation request for our attorneys. May I ask a few basic questions for the request?"
     },
     {
      "who": "caller",
@@ -1552,7 +1552,7 @@
     },
     {
      "who": "kate",
-     "text": "Got it. Please keep that letter somewhere safe and bring it to the consultation. For our conflict check, what's the name of the person or company on the other side?"
+     "text": "Got it. Please keep that letter somewhere safe. For our conflict check, what's the name of the person or company on the other side?"
     },
     {
      "who": "caller",
@@ -1564,7 +1564,7 @@
     },
     {
      "who": "kate",
-     "text": "Thank you. You don't need to tell me anything more about the case — the attorney will go through the details with you in confidence. Because of your deadline, I'm marking this as time-sensitive. Would you prefer to meet in person or by video?"
+     "text": "Thank you. You don't need to tell me anything more about the case. Because of your deadline, I'm marking this as time-sensitive. Would you prefer an in-person or a video consultation?"
     },
     {
      "who": "caller",
@@ -1657,7 +1657,7 @@
     },
     {
      "who": "kate",
-     "text": "Entiendo que esto le preocupa, y qué bueno que llamó. Yo no puedo dar asesoría legal, pero sí puedo registrar una solicitud de consulta para nuestros abogados. Para que el abogado llegue preparado, ¿le puedo hacer unas preguntas básicas?"
+     "text": "Entiendo que esto le preocupa, y qué bueno que llamó. Yo no puedo dar asesoría legal, pero sí puedo registrar una solicitud de consulta para nuestros abogados. ¿Le puedo hacer unas preguntas básicas para la solicitud?"
     },
     {
      "who": "caller",
@@ -1687,7 +1687,7 @@
     },
     {
      "who": "kate",
-     "text": "Muy bien. Guarde esa carta en un lugar seguro y tráigala a la consulta. Para nuestra revisión de conflictos de interés, ¿cuál es el nombre de la persona o empresa de la otra parte?"
+     "text": "Muy bien. Guarde esa carta en un lugar seguro. Para nuestra revisión de conflictos de interés, ¿cuál es el nombre de la persona o empresa de la otra parte?"
     },
     {
      "who": "caller",
@@ -1699,7 +1699,7 @@
     },
     {
      "who": "kate",
-     "text": "Gracias. No necesita contarme nada más del caso; el abogado lo revisará con usted de forma confidencial. Por el plazo, voy a marcar su caso como urgente. ¿Prefiere reunirse en persona o por videollamada?"
+     "text": "Gracias. No necesita contarme nada más del caso. Por el plazo, voy a marcar su caso como urgente. ¿Prefiere una consulta en persona o por videollamada?"
     },
     {
      "who": "caller",
@@ -1792,7 +1792,7 @@
     },
     {
      "who": "kate",
-     "text": "Je comprends que c'est inquiétant, et je suis contente que vous ayez appelé. Je ne peux pas donner de conseils juridiques moi-même, mais je peux noter une demande de consultation pour nos avocats. Pour que l'avocat soit bien préparé, puis-je vous poser quelques questions de base?"
+     "text": "Je comprends que c'est inquiétant, et je suis contente que vous ayez appelé. Je ne peux pas donner de conseils juridiques moi-même, mais je peux noter une demande de consultation pour nos avocats. Puis-je vous poser quelques questions de base pour la demande?"
     },
     {
      "who": "caller",
@@ -1822,7 +1822,7 @@
     },
     {
      "who": "kate",
-     "text": "Très bien. Gardez cette lettre en lieu sûr et apportez-la à la consultation. Pour notre vérification de conflits d'intérêts, quel est le nom de la personne ou de l'entreprise de l'autre partie?"
+     "text": "Très bien. Gardez cette lettre en lieu sûr. Pour notre vérification de conflits d'intérêts, quel est le nom de la personne ou de l'entreprise de l'autre partie?"
     },
     {
      "who": "caller",
@@ -1834,7 +1834,7 @@
     },
     {
      "who": "kate",
-     "text": "Merci. Vous n'avez pas besoin de m'en dire plus sur le dossier; l'avocat en discutera avec vous en toute confidentialité. Étant donné le délai, j'indique que c'est urgent. Préférez-vous une rencontre en personne ou par vidéo?"
+     "text": "Merci. Vous n'avez pas besoin de m'en dire plus sur le dossier. Étant donné le délai, j'indique que c'est urgent. Préférez-vous une consultation en personne ou par vidéo?"
     },
     {
      "who": "caller",
