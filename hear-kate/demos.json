@@ -105,7 +105,7 @@
     ],
     [
      "kate",
-     "Thank you. I've recorded a service request for 412 Birch Road — today, or tomorrow morning. The team will call you to confirm a time. What's your name and number?"
+     "Thank you. I can take a service request for 412 Birch Road — today, or tomorrow morning — for the team. What's your name and number?"
     ],
     [
      "caller",
@@ -225,7 +225,7 @@
     ],
     [
      "kate",
-     "Thanks, Jordan. I've recorded your showing request; the listing agent will call you to confirm a time."
+     "Thanks, Jordan. Your showing request is noted for the listing agent."
     ],
     [
      "caller",
@@ -285,7 +285,7 @@
     ],
     [
      "kate",
-     "Gracias, Lucía. Ya registré su pedido para el equipo; ellos le confirmarán los detalles y el precio. ¿Algo más?"
+     "Gracias, Lucía. Su pedido queda anotado para el equipo. ¿Algo más?"
     ],
     [
      "caller",
@@ -342,7 +342,7 @@
     ],
     [
      "kate",
-     "Gracias. Registré la solicitud para 412 Birch Road: hoy o mañana temprano. El equipo le llamará para confirmar la hora. ¿Su nombre y número?"
+     "Gracias. Puedo tomar una solicitud para 412 Birch Road, hoy o mañana temprano. ¿Me da su nombre y número?"
     ],
     [
      "caller",
@@ -462,7 +462,7 @@
     ],
     [
      "kate",
-     "Gracias, Diego. Registré su solicitud; el agente le llamará para confirmar la hora."
+     "Gracias, Diego. Su solicitud queda anotada para el agente."
     ],
     [
      "caller",
@@ -522,7 +522,7 @@
     ],
     [
      "kate",
-     "Merci, Geneviève. J’ai noté votre demande de commande pour l’équipe; elle vous confirmera les détails et le prix. Autre chose?"
+     "Merci, Geneviève. Votre demande de commande est notée pour l’équipe. Autre chose?"
     ],
     [
      "caller",
@@ -579,7 +579,7 @@
     ],
     [
      "kate",
-     "Merci. J’ai noté une demande de service pour le 412 Birch Road, aujourd’hui ou demain matin. L’équipe vous rappellera pour confirmer l’heure. Votre nom et votre numéro?"
+     "Merci. Je peux noter une demande de service pour le 412 Birch Road, aujourd’hui ou demain matin. Votre nom et votre numéro?"
     ],
     [
      "caller",
@@ -631,7 +631,7 @@
     ],
     [
      "kate",
-     "Je ne voudrais pas vous donner une mauvaise information sur les assurances; je note votre question pour l’équipe, qui vous la confirmera en vous rappelant."
+     "Je n’ai pas cette information sur les assurances. Je peux noter votre question pour l’équipe."
     ],
     [
      "caller",
@@ -699,7 +699,7 @@
     ],
     [
      "kate",
-     "Merci, Olivier. J’ai noté votre demande de visite; le courtier inscripteur vous rappellera pour confirmer l’heure."
+     "Merci, Olivier. Votre demande de visite est notée pour le courtier inscripteur."
     ],
     [
      "caller",
@@ -1003,7 +1003,7 @@
     },
     {
      "who": "kate",
-     "text": "Perfecto. El equipo le va a llamar en breve para confirmar la hora de la visita, al número desde el que llama, que termina en 2291, ¿verdad?"
+     "text": "Perfecto. Anoto la solicitud urgente para el equipo con el número desde el que llama, que termina en 2291, ¿verdad?"
     },
     {
      "who": "caller",
@@ -1012,7 +1012,7 @@
     },
     {
      "who": "kate",
-     "text": "Lo está haciendo muy bien, Miguel. La ayuda ya está en camino. Abríguense, y llámenos cuando quiera si algo cambia."
+     "text": "Lo está haciendo muy bien, Miguel. Su solicitud urgente queda anotada para el equipo. Abríguense, y llámenos cuando quiera si algo cambia."
     },
     {
      "who": "caller",
@@ -1135,7 +1135,7 @@
     },
     {
      "who": "kate",
-     "text": "Parfait. L'équipe va vous rappeler sous peu pour confirmer l'heure de la visite, au numéro d'où vous appelez, qui se termine par 2291, c'est bien ça?"
+     "text": "Parfait. Je note la demande urgente pour l’équipe, avec le numéro d’où vous appelez, qui se termine par 2291, c’est bien ça?"
     },
     {
      "who": "caller",
@@ -1144,7 +1144,7 @@
     },
     {
      "who": "kate",
-     "text": "Vous faites tout ce qu'il faut, Marc. L'aide s'en vient. Restez au chaud, et rappelez-nous en tout temps si quelque chose change."
+     "text": "Vous faites tout ce qu’il faut, Marc. Votre demande urgente est notée pour l’équipe. Restez au chaud, et rappelez-nous en tout temps si quelque chose change."
     },
     {
      "who": "caller",
@@ -1496,7 +1496,7 @@
     },
     {
      "who": "kate",
-     "text": "Gracias, Valeria. Registré una solicitud de consulta prioritaria para el martes o miércoles en la tarde, con la fecha, el número de invitados, el diseño y los sabores. El equipo le va a llamar para confirmar la hora, normalmente el mismo día."
+     "text": "Gracias, Valeria. Registré una solicitud de consulta prioritaria para el martes o miércoles en la tarde, con la fecha, el número de invitados, el diseño y los sabores."
     },
     {
      "who": "caller",
@@ -1622,7 +1622,7 @@
     },
     {
      "who": "kate",
-     "text": "Merci, Émilie. J'ai noté une demande de consultation prioritaire pour mardi ou mercredi après-midi, avec la date, le nombre d'invités, le design et les saveurs. L'équipe vous rappellera pour confirmer l'heure, habituellement la journée même."
+     "text": "Merci, Émilie. J'ai noté une demande de consultation prioritaire pour mardi ou mercredi après-midi, avec la date, le nombre d'invités, le design et les saveurs."
     },
     {
      "who": "caller",
@@ -2143,7 +2143,7 @@
     },
     {
      "who": "kate",
-     "text": "Merci, Julien. J'ai noté une demande urgente de consultation par vidéo pour demain, avec votre délai du vendredi treize. Notre équipe d'accueil vous rappellera pour confirmer l'heure avec un avocat."
+     "text": "Merci, Julien. J'ai noté une demande urgente de consultation par vidéo pour demain, avec votre délai du vendredi treize."
     },
     {
      "who": "caller",

@@ -200,7 +200,7 @@
 <div aria-hidden="true" class="hero-orbit orb-b"></div>
 <div class="hero-copy">
 <div class="eyebrow"><span aria-hidden="true" class="status-dot"></span> INTRODUCING KATE <span class="eyebrow-pilot">PRIVATE PILOT IN DEVELOPMENT</span></div>
-<h1 id="hero-title">Meet Kate.<br/><em>One hello. Many languages.</em></h1>
+<h1 id="hero-title">Meet Kate.<br/><em>One hello. More languages coming.</em></h1>
 <p class="hero-subtitle">Make language one less barrier to growing your business. Kate answers calls in English today. Latin American Spanish and Canadian French are in testing; each language is offered only after it passes our call tests—without robotic phone menus.</p>
 <p class="hero-global-note"><span aria-hidden="true" class="global-globe">◎</span><span><strong>Built for businesses in the United States and Canada.</strong> Kate gets her own local US or Canadian number. You can forward your existing line to it.<a href="#hire-kate">See how setup works</a></span></p>
 <div class="hero-actions"><a class="button button-primary" href="#early-access">Hire Kate <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#capabilities">Why businesses choose Kate <span aria-hidden="true">↓</span></a></div>
@@ -249,7 +249,7 @@
 <article class="feature-card"><span class="feature-num">01</span><span aria-hidden="true" class="feature-symbol">◉</span><h3>She answers naturally</h3><p>No endless “press 1” or “press 2” menus. Kate is designed to let people explain what they need in their own words.</p></article>
 <article class="feature-card"><span class="feature-num">02</span><span aria-hidden="true" class="feature-symbol">⌁</span><h3>She learns your business</h3><p>With your approved information, Kate can explain services, hours, and the next step for a caller.</p></article>
 <article class="feature-card"><span class="feature-num">03</span><span aria-hidden="true" class="feature-symbol">✳</span><h3>She takes a helpful message</h3><p>For requests she cannot complete, Kate takes a message for your team with the caller’s name, number and reason.</p></article>
-<article class="feature-card"><span class="feature-num">04</span><span aria-hidden="true" class="feature-symbol">↗</span><h3>She knows when a person is needed</h3><p>When a caller needs a person, Kate takes a message for your team. She never promises when anyone will call back, and live call transfers are not available.</p></article>
+<article class="feature-card"><span class="feature-num">04</span><span aria-hidden="true" class="feature-symbol">↗</span><h3>She knows when a person is needed</h3><p>When a caller needs a person, Kate takes a message for your team. Live call transfers are not available.</p></article>
 <article class="feature-card"><span class="feature-num">05</span><span aria-hidden="true" class="feature-symbol">≡</span><h3>She keeps you informed</h3><p>Call summaries in Kate Inbox help your team understand why someone called and what follow-up may be needed.</p></article>
 <article class="feature-card"><span class="feature-num">06</span><span aria-hidden="true" class="feature-symbol">◇</span><h3>She works to your rules</h3><p>You decide what Kate may say and which information she can use. Every request she takes goes to your team.</p></article>
 </div>
@@ -301,7 +301,7 @@
 <ul><li>Everything in Business · up to 3 chosen call languages (planned)</li><li>Natural caller-language recognition where compatible (planned)</li><li>Up to 2 CRM connections (planned)</li><li>Detailed call reports & analytics (planned)</li><li>Up to 10 dashboard users (planned)</li><li>Priority assistance (planned)</li></ul>
 <a class="plan-action" href="mailto:support@omaeai.com?subject=Kate%20early%20access%20%E2%80%93%20Pro&amp;body=Business%20name%3A%0ACity%20and%20state%20/%20province%3A%0ACountry%20%28United%20States%20or%20Canada%29%3A%0ATypical%20calls%20per%20week%3A%0APlan%20of%20interest%20%28Starter%20/%20Business%20/%20Pro%29%3A%0ACall%20language%20%28English%20today%29%3A%0A" aria-label="Ask about Kate Pro by email">Ask about Pro ↗</a>
 </article></div>
-<div class="pricing-setup"><div><strong>No required activation fee</strong></div>
+<div class="pricing-setup"><div><strong>Activation terms are shown before any purchase</strong></div>
 <a href="#hire-kate">Explore the number setup options ↗</a></div>
 <p class="pricing-fineprint"><strong>Launch pricing preview—not yet available to purchase.</strong> Rates and features are approved design targets, not yet available for purchase; launch terms remain subject to validation. Prices shown are in USD, per business, before applicable taxes. Subscriptions are shown month-to-month; annual rates have not been finalized. AI minutes are monthly allowances; additional usage, number eligibility, call capacity, overage rates, and activation terms will be disclosed before purchases are enabled. No sign-up, charge, or number purchase occurs on this preview site.</p>
 </section>
@@ -336,7 +336,7 @@
   <div class="field-row kate-extra-language" hidden><label for="kate-third-language">Third language (Pro only)</label><select id="kate-third-language"><option value="">None selected</option><option value="en-US">English — available for calls</option><option value="es-419">Spanish (Latin America) — in testing, not yet available</option><option value="fr-CA">French (Canada) — in testing, not yet available</option></select></div>
  </div>
  <p class="kate-language-status" id="kate-language-status" aria-live="polite">One call language on this plan. English is available for Kate's calls today. Preview only; nothing is activated here.</p>
- <p class="field-hint">This website is available in English, Spanish and French; that is website translation only. Kate's verified calling language today is English; Spanish and French calls are in testing. Pro will aim to recognize a caller's language naturally, without keypad menus. International calling is not yet live; phone-number eligibility varies by country and provider.</p>
+ <p class="field-hint">This website is available in English, Spanish and French; that is website translation only. Kate's verified calling language today is English; Spanish and French calls are in testing. Pro will aim to recognize a caller's language naturally, without keypad menus. Kate is available for businesses in the United States and Canada.</p>
 </div>
 
 <div class="intl-country-row">
@@ -397,7 +397,7 @@
   'use strict';
   const examples = [
     { caller: 'Hi, I had a question about your services.', agent: "Of course! I’m Kate, and I’d be happy to help. What would you like to know?" },
-    { caller: 'Are you still available to help this evening?', agent: "I’m glad you called. I can help with general questions or take a message for the team to follow up." },
+    { caller: 'Are you still available to help this evening?', agent: "I’m glad you called. I can help with general questions or take a message for the team." },
     { caller: 'Could someone call me back tomorrow?', agent: "I can take a message for the team with your name, your number and what you need." }
   ];
   const buttons = document.querySelectorAll('.scenario');
@@ -524,9 +524,9 @@ function refresh(){
  'El país elegido determina el prefijo. Comprar números y desviar llamadas depende de la elegibilidad del proveedor local. Esta demostración no comprueba la disponibilidad.',
  "Le pays choisi détermine l'indicatif. L'achat de numéros et le renvoi d'appels dépendent de l'opérateur local. Ceci n'est pas une vérification de disponibilité."
  );
- hint.textContent=L('Enter a sample number starting with '+(dial()||'the international code, for example +33')+'. No verification or routing changes will occur.',
- 'Introduce un número de ejemplo que empiece por '+(dial()||'el prefijo internacional, por ejemplo +33')+'. No se verificará ni se modificarán las llamadas.',
- "Saisissez un numéro d'exemple commençant par "+(dial()||"l'indicatif international, par exemple +33")+". Aucun appel ni routage ne sera modifié."
+ hint.textContent=L('Enter a sample number starting with '+(dial()||'+1 (United States and Canada)')+'. No verification or routing changes will occur.',
+ 'Introduce un número de ejemplo que empiece por '+(dial()||'+1 (Estados Unidos y Canadá)')+'. No se verificará ni se modificarán las llamadas.',
+ "Saisissez un numéro d'exemple commençant par "+(dial()||"+1 (États-Unis et Canada)")+". Aucun appel ni routage ne sera modifié."
  );
  phone.placeholder=(code()==='FR'?'+33 1 23 45 67 89':code()==='GB'?'+44 20 1234 5678':code()==='KE'?'+254 20 123 4567':code()==='CA'?'+1 416 555 0100':code()==='US'?'+1 612 555 0100':(dial()||'+33')+' …');
  phone.value='';
@@ -565,7 +565,7 @@ existingForm.addEventListener('submit',event=>{
  const raw=phone.value.trim();
  const cleaned=raw.replace(/[\s().-]/g,'');
  if(!/^\+[1-9]\d{6,14}$/.test(cleaned) || (dial()&&!cleaned.startsWith(dial()))) {
- phone.setCustomValidity(L('Enter a sample number with the selected country code (e.g. +33 1 23 45 67 89), 7 to 15 digits in total.','Introduce un número de ejemplo con el prefijo del país elegido (p. ej., +33 1 23 45 67 89), entre 7 y 15 dígitos.','Saisissez un numéro d’exemple avec l’indicatif du pays choisi (p. ex. +33 1 23 45 67 89), entre 7 et 15 chiffres.'));
+ phone.setCustomValidity(L('Enter a sample number with the selected country code (e.g. +1 612 555 0100), 7 to 15 digits in total.','Introduce un número de ejemplo con el prefijo del país elegido (p. ej., +1 612 555 0100), entre 7 y 15 dígitos.','Saisissez un numéro d’exemple avec l’indicatif du pays choisi (p. ex. +1 612 555 0100), entre 7 et 15 chiffres.'));
  phone.reportValidity();phone.setCustomValidity('');return;
  }
  if(!providerChoice.value){providerChoice.reportValidity();return;}
